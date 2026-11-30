@@ -44,9 +44,15 @@ Inspect complete picture and sound, including phrasing, pauses, emotional emphas
 the ending. Distinguish observation from inference and identity from creative inspiration. If the user
 supplies only a social-video URL, request the file; there is no link downloader in this skill.
 
-A real presenter's recording can guide identity/performance within the live model's supported capabilities.
-Photos establish appearance, not voice. Direct a fictional presenter when no real identity is requested;
-do not force personal uploads or invent real testimony, credentials, product trials or use history.
+Read [presenter references](references/presenter-references.md) before fixing who appears and from what.
+A recording the user made of themselves or the presenter speaking is the strongest reference: use it as the
+video reference whenever one is supplied, ahead of photos. With photos alone, use a good photo as it is and
+rebuild a weak one as a character sheet first. When the user gives no reference of the presenter, or only
+photos, present the Script Plan and the preview choice as usual and, in that same response, ask whether they
+have a video or voice recording of themselves, saying how much it improves likeness and delivery.
+Photos and videos establish appearance and delivery, not voice. Direct an invented presenter when no real
+identity is requested; an upload is invited, never required. Do not invent real testimony, credentials,
+product trials or use history.
 
 ## Author the opening and the useful conversation
 

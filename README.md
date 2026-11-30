@@ -118,6 +118,8 @@ OpenArt signs in through my browser with OAuth, so skip API keys. When you finis
 | `ad-variation` | Presenter-led ads remade, edited or varied: new openings, B-roll, captions and sound |
 | `ad-remake` | An existing ad remade with a new product, person or script, using the same workflow as `ad-variation` |
 | `product-listing-video` | Videos for product-detail galleries such as Amazon listings |
+| `shot-plan` | Videos that are not ads: short films, short dramas, animation, comedy, mood pieces and explainers |
+| `video-resize` | An existing video in another aspect ratio, such as 9:16 for TikTok or 16:9 for YouTube, using the same workflow as `shot-plan` |
 
 Each skill plans the script and shots with you, quotes the credits, and generates with Seedance
 through OpenArt after you approve. Plain image and video requests need no skill.
@@ -129,6 +131,19 @@ Attach a product photo and type:
 ```
 /ugc A young commuter shows how this travel mug keeps her coffee hot all morning. Vertical, for TikTok.
 ```
+
+## Updating skills
+
+`skills/` is copied from the Claude builds (`-v1-mcp-claude`) in OpenArt's internal skills source
+repository; skills are changed there, not here. [`.github/skills-source.json`](.github/skills-source.json)
+maps each skill name to its package in the source and records the synced commit and each file's SHA-256.
+CI fails while `skills/` differs from it. To update from a local checkout of the source:
+
+```bash
+node .github/scripts/sync-skills.mjs --source <checkout>   # --ref <commit> instead of origin/main
+```
+
+To add or remove a skill, edit `skills` in the record, then sync.
 
 ## Privacy
 
