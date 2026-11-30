@@ -130,6 +130,19 @@ Attach a product photo and type:
 /ugc A young commuter shows how this travel mug keeps her coffee hot all morning. Vertical, for TikTok.
 ```
 
+## Updating skills
+
+`skills/` is copied from the Claude builds (`-v1-mcp-claude`) in OpenArt's internal skills source
+repository; skills are changed there, not here. [`.github/skills-source.json`](.github/skills-source.json)
+maps each skill name to its package in the source and records the synced commit and each file's SHA-256.
+CI fails while `skills/` differs from it. To update from a local checkout of the source:
+
+```bash
+node .github/scripts/sync-skills.mjs --source <checkout>   # --ref <commit> instead of origin/main
+```
+
+To add or remove a skill, edit `skills` in the record, then sync.
+
 ## Privacy
 
 See OpenArt's [terms and privacy policy](https://openart.ai/suite/terms).
