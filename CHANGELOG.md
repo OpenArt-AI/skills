@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/OpenArt-AI/skills/compare/v0.3.0...v0.4.0) (2026-11-30)
+
+
+### Features
+
+* add shot-plan and video-resize skills ([#14](https://github.com/OpenArt-AI/skills/issues/14)) ([27d01f3](https://github.com/OpenArt-AI/skills/commit/27d01f3c03fbc7266a64eb8ca31dfe748b8dd2bd))
+
 ## [0.3.0](https://github.com/OpenArt-AI/skills/compare/v0.2.0...v0.3.0) (2026-11-06)
 
 
