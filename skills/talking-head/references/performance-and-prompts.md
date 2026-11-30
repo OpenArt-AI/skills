@@ -38,7 +38,8 @@ Use supported attachment notation returned by the tool, not invented tokens. A p
 without an uploaded reference does not condition the model on that video. Avoid accidentally literalizing
 editorial language such as "show the app" into a floating screen or a prop in the room.
 
-Use an existing accurate portrait or recording directly when it suffices. If a new starting still is necessary,
+Use a speaking recording or an accurate portrait directly when it suffices; rebuild a weak photo as a
+character sheet under [presenter references](presenter-references.md). If a new starting still is necessary,
 generate it through OpenArt MCP with an appropriate live image model and inspect identity, wardrobe,
 hands, setting, crop, visible eyes and mouth before using it. Do not generate storyboards or supporting imagery
 by default. Seedance remains the video generation route.

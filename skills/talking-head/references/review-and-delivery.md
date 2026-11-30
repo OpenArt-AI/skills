@@ -11,7 +11,9 @@ For every clip record evidence and accepted, rejected, or unverified status for:
 - Music: fitting planned BGM is audible but subordinate to speech, with coherent entry/ending and no competing
   vocals; an intentional unscored take has no music. Use [music and sound](music-and-sound.md).
 - Lip sync: mouth movement matches speech throughout, including beginnings and endings.
-- Person: recognizable identity, consistent wardrobe/hair, stable face and plausible hands/body.
+- Person: recognizable identity, consistent wardrobe/hair, stable face and plausible hands/body. When a
+  recording, photo or character sheet of a real person was the reference, compare the result with it side by
+  side: the face and the way the person speaks and reacts should read as the same person.
 - Performance: requested gaze, expression, gesture, tone and room for breathing; clear, credible explanation
   without unsupported expertise or an exaggerated announcer performance.
 - Talking Head treatment: a credible camera-facing relationship, brief-appropriate framing/light and

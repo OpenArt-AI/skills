@@ -21,6 +21,9 @@ references together.
 
 ## Experience and output
 
+A video you recorded of yourself speaking, even a quick phone selfie, is the best reference for a video of
+you: add it, with a voice recording if you want your own voice. From photos alone the skill uses a good
+photo directly, rebuilds a weak one as a character sheet first, and asks whether you have a recording.
 Product-page URLs can supply facts and product-image sources; upload actual reference-video files for
 analysis. Social-video URL downloading is not included. Read the [shared workflow](references/video-experience.md).
 Full model prompts and readable Script Plans are authored together before generation approval. All planned

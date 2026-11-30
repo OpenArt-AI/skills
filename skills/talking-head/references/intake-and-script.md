@@ -26,10 +26,11 @@ per-request model limits and measured generated duration.
 | Product evidence | Visible appearance and documented capabilities | Unseen features, performance numbers, reviews or personal experience |
 | Approved copy | Exact spoken content and requested pronunciation | Permission to shorten locked wording |
 
-For a real presenter, prefer an existing clear speaking recording, then a suitable new recording if needed,
-then real photos when recording is impractical. Inspect useful ranges and live reference limits before selecting
-the upload. Do not force a new recording if existing assets suffice. If no real identity is requested, direct
-a fictional presenter. Keep voice identity separate from appearance and delivery style.
+For a real presenter, follow [presenter references](presenter-references.md): a speaking recording first,
+then good photos, then a character sheet rebuilt from a weak photo. When there is no recording, invite one
+in the response that presents the Script Plan, without holding the plan for it. Inspect useful ranges and
+live reference limits before selecting the upload. If no real identity is requested, direct an invented
+presenter. Keep voice identity separate from appearance and delivery style.
 
 Create a keep/change map for revisions: words, face, vocal qualities, wardrobe, background, framing, gesture,
 pace and tone. Lock what the user requested, not every accidental detail in the reference. A new performance
