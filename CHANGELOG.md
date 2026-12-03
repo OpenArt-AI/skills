@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/OpenArt-AI/skills/compare/v0.4.0...v0.5.0) (2026-12-03)
+
+
+### Features
+
+* add the Cursor plugin manifest ([#16](https://github.com/OpenArt-AI/skills/issues/16)) ([c35d128](https://github.com/OpenArt-AI/skills/commit/c35d128b5c8e3f5920fdb274c392bf203f4660b4))
+
 ## [0.4.0](https://github.com/OpenArt-AI/skills/compare/v0.3.0...v0.4.0) (2026-11-30)
 
 
