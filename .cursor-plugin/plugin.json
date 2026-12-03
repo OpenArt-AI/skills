@@ -1,0 +1,25 @@
+{
+  "name": "openart",
+  "displayName": "OpenArt",
+  "version": "0.4.0",
+  "description": "Generate AI images and videos with OpenArt.",
+  "author": {
+    "name": "OpenArt Inc"
+  },
+  "homepage": "https://openart.ai",
+  "repository": "https://github.com/OpenArt-AI/skills",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "openart",
+    "skills",
+    "agent-skills",
+    "mcp",
+    "ai-image",
+    "ai-video",
+    "image-generation",
+    "video-generation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
