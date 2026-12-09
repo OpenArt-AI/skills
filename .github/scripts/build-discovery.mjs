@@ -36,8 +36,8 @@ function parseFrontmatter(markdown, filePath) {
     data[field[1]] = field[2].trim();
   }
   for (const key of ["name", "description"]) {
-    if (!data[key] || /^[|>"']|\s#/.test(data[key])) {
-      fail(`${filePath}: frontmatter ${key} must be a non-empty plain one-line value`);
+    if (!data[key] || /^[|>"'[{#*&!%@`]|\s#/.test(data[key]) || /^(?:null|~|true|false|[+-]?\.?\d[\d.]*)$/i.test(data[key])) {
+      fail(`${filePath}: frontmatter ${key} must be a non-empty plain one-line string`);
     }
   }
   // The skills CLI silently skips index entries whose description exceeds the RFC's 1024 characters.
