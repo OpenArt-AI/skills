@@ -12,6 +12,7 @@ const REPO = "OpenArt-AI/skills";
 const SCHEMA_URL = "https://schemas.agentskills.io/discovery/0.2.0/schema.json";
 const SKILL_NAME_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX_SKILL_NAME_LENGTH = 64;
+const MAX_DESCRIPTION_LENGTH = 1024;
 const TAR_BLOCK_BYTES = 512;
 const USTAR_NAME_MAX_BYTES = 100;
 
@@ -29,13 +30,19 @@ function parseFrontmatter(markdown, filePath) {
   if (!match) fail(`Missing YAML frontmatter in ${filePath}`);
   const data = {};
   for (const line of match[1].split(/\r?\n/)) {
+    if (line.trim() === "") continue;
     const field = line.match(/^([A-Za-z0-9_-]+):[ \t]*(.*)$/);
-    if (field) data[field[1]] = field[2].trim();
+    if (!field) fail(`${filePath}: frontmatter line is not a one-line \`key: value\`: ${line}`);
+    data[field[1]] = field[2].trim();
   }
   for (const key of ["name", "description"]) {
-    if (!data[key] || /^[|>"']/.test(data[key])) {
+    if (!data[key] || /^[|>"']|\s#/.test(data[key])) {
       fail(`${filePath}: frontmatter ${key} must be a non-empty plain one-line value`);
     }
+  }
+  // The skills CLI silently skips index entries whose description exceeds the RFC's 1024 characters.
+  if (data.description.length > MAX_DESCRIPTION_LENGTH) {
+    fail(`${filePath}: description is ${data.description.length} characters, over ${MAX_DESCRIPTION_LENGTH}`);
   }
   return data;
 }
