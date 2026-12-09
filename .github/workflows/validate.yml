@@ -18,6 +18,7 @@ jobs:
           node-version: 24
       - run: node .github/scripts/check-manifests.mjs
       - run: node .github/scripts/sync-skills.mjs --check
+      - run: node .github/scripts/build-discovery.mjs --tag v0.0.0-validate --out "$RUNNER_TEMP/discovery"
       - run: npm install --global @anthropic-ai/claude-code
       - run: claude plugin validate --strict .
       - name: List skills
