@@ -15,8 +15,8 @@ and Codex, use the OpenArt app from the OpenAI directory instead. Keep [SKILL.md
 references together.
 
 An agent needs a working OpenArt MCP connection, appropriate model access and credits, and media inspection
-capabilities. Hypit is not required. FFprobe/FFmpeg may inspect metadata or extract review frames when available;
-they are not used to edit or assemble the deliverable. Audio/video playback is needed for full acceptance.
+capabilities. FFprobe/FFmpeg may inspect metadata or extract review frames when available.
+Audio/video playback is needed for full acceptance.
 
 Examples:
 
@@ -41,10 +41,21 @@ identity is intended. Supply verified product facts if copy must be written.
 - Prompts, generation settings and task receipts suitable for targeted regeneration.
 - Per-clip review status with unresolved limitations.
 
-This is a footage generator. Music is generated inside the original clips; it does not deliver a separate
-soundtrack, stitched video, B-roll, subtitles, graphic overlays or an editable composition project.
+Music is generated inside the original clips. B-roll and supporting shots belong to other workflows.
 Exact voice identity and seamless continuity are not guaranteed by references
 or prompts; the generated results must be checked.
+
+In an agent that runs commands on your computer, the takes are joined in
+order into one video and captions that follow the speech are added afterwards, exactly as written, along
+with any on-screen words you ask for. You see the preview with them in place, and changing a word is a new
+render, not a new generation. The first time, the agent says what it needs to set up on your computer and
+asks before installing anything. In chat hosts you receive the individual takes.
+
+The presenter is first created as a multi-angle character image and shown to you. Once you accept it, it is
+used in every generation, revision and variant, so the presenter stays the same person. With no photo, the
+presenter is designed for your message and audience. From your own photos, the image is built from them and
+used together with them. A recording you supply of the presenter is used as the reference instead. It is
+listed in the plan with its cost, and you can skip it.
 
 ## Shared creation experience
 

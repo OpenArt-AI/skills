@@ -28,8 +28,8 @@ from the target presenter's identity recording.
 
 If playback, audio or source access is unavailable, identify exactly what was inspected. Request the missing
 material when essential, or proceed with explicit limitations when the user's task still permits it.
-Do not describe full audiovisual understanding from a contact sheet alone. No Hypit ingestion, WhisperX
-alignment or composition project is required; available transcription can assist analysis but is not mandatory.
+Do not describe full audiovisual understanding from a contact sheet alone. Available transcription can
+assist analysis but is not mandatory.
 
 ## Read how the recommendation is written
 

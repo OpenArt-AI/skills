@@ -33,9 +33,17 @@ Do not silently remove required copy, mute essential speech, or hide geometry er
 
 Deliver accessible selected videos, variant labels, the complete prompts, task/settings/reference records,
 and accepted/rejected/unverified review findings. Explain limitations requiring unavailable playback or manual
-review. Do not claim measured performance, universal platform compliance or an editable post-production project.
+review. Do not claim measured performance or universal platform compliance.
 If only prompts were requested, deliver them with the assumptions and variant rationale without implying that
 their video quality has been tested.
+
+Where finishing is on, review in two passes. First the generated picture, before anything is added: it is
+free of subtitles and stray lettering, and a take with burned-in text is generated again. Then the added
+layer, as [finishing on this machine](finishing-execution.md) describes: settle every added word, its timing
+and its place on the contact sheet before rendering, and after rendering confirm the file's duration, size
+and sound and look at one frame from its last second. A wrong or missing added word is corrected by a new
+render of the same picture. Deliver the rendered file first; the clean generations stay available alongside
+it.
 
 ## Creative intent check
 

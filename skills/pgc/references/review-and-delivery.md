@@ -1,4 +1,4 @@
-# Review and deliver original footage
+# Review and deliver
 
 Review each full clip with sound, plus targeted ranges around head turns, hand gestures and sentence endings.
 Probe actual duration, dimensions and audio streams. A present audio stream does not prove audible or correct
@@ -17,7 +17,8 @@ For every clip record evidence and accepted, rejected, or unverified status for:
 - PGC treatment: deliberate camera placement, stable focus/exposure, controlled lighting and clear speech
   consistent with the brief, rather than an accidental switch to casual phone-selfie styling.
 - Shot: correct framing, setting, aspect ratio and a continuous presenter image without unrequested cuts.
-- Clean footage: no B-roll, captions, stickers, graphic overlays, end cards or unintended props.
+- Clean footage: the generated clip has no B-roll, captions, stickers, graphic overlays, end cards or
+  unintended props.
 
 For multiple clips, compare vocal character, level, room tone, intended music character, identity, clothing,
 lighting and crop across the ordered set. Verify the script ledger covers all required speech. A visual match does not establish
@@ -31,6 +32,14 @@ Return an accessible link or local file for each original generated clip, ordere
 manifest with clip ID, order, exact dialogue, requested and measured duration, selected output, reference roles,
 task ID, settings/prompt location and QA findings. Keep the brief, script and full receipts alongside it when
 filesystem access permits. These are regeneration records, not an editable composition or deterministic rebuild.
+
+Where finishing is on, review in two passes. First the generated picture, before anything is added: it is
+free of subtitles and stray lettering, and a take with burned-in text is generated again. Then the added
+layer, as [finishing on this machine](finishing-execution.md) describes: settle every added word, its timing
+and its place on the contact sheet before rendering, and after rendering confirm the file's duration, size
+and sound and look at one frame from its last second. A wrong or missing added word is corrected by a new
+render of the same picture. Deliver the rendered file first, described as joined takes; the clean
+generations stay available alongside it.
 
 Clearly distinguish successful generation from completed review, and raw footage from an assembled advertisement.
 Never claim a single continuous performance or finished video when the delivery consists of separate clips.

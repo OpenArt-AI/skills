@@ -40,7 +40,9 @@ numbers or a universal cue structure. A sound reference supplies relevant traits
 exact recording or synchronize generated footage deterministically.
 
 Verify the live route supports the planned native audio and set only supported controls. Generate the music
-inside the commercial; this skill does not add a separate soundtrack or local mixing pipeline. Resolve capability
+inside the commercial.
+Where finishing is on, a music file the user supplies can also be laid under the finished video, as
+[finishing craft](finishing-craft.md) describes. Resolve capability
 gaps rather than returning a silent version as equivalent. Independently generated variants can share musical
 direction without guaranteeing the same track or exact timing.
 

@@ -54,8 +54,18 @@ of the same length and one more charge.
 
 ## Listing bindings
 
+- OpenArt has no tool that adds captions, titles or an end card, or joins clips. Where finishing is on,
+  [finishing on this machine](finishing-execution.md) does these after generation: generate the picture
+  without added text, leave added words out of the prompt, and state once that the frame carries no
+  subtitles, captions, titles or graphic overlays.
 - Give each SKU its own request with only that SKU's references, named by role and order, so color, size and
   accessories do not leak between versions.
 - A shot that must open on the exact catalog photo uses `image2video`; otherwise use `element2video`.
+- A model or demonstrator the viewer follows gets a character sheet under [characters](character-sheet.md):
+  `openart_generate_image` with GPT Image 2.6 Sunburst, mode `text2image` from a written design or
+  `image2image` with the user's photos in `visualReferences`, and `aspectRatio` `16:9`. Pass the accepted
+  sheet, together with the user's own photos of that person, in the `visualReferences` of every video
+  request that includes them, name them under the person in the prompt, and count each sheet in the plan and
+  the quote.
 - A requested cover or thumbnail is a separate `openart_generate_image` request (`image2image` with the SKU
   photo), with its own form, quote and product-fidelity review.

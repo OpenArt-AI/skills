@@ -20,11 +20,21 @@ references together.
 
 ## Output and boundaries
 
-For video requests, receive model-generated ads, prompts, reference/settings/task records and review notes.
-Multiple shots, graphics, music or speech are generated inside the video when appropriate and supported.
+For video requests, receive finished ads, prompts, reference/settings/task records and review notes.
+Multiple shots, music and speech are generated inside the video when appropriate and supported.
 Normally include fitting background music, with energy chosen for the product and creative treatment;
 preserve explicit no-music requests and formats better served by natural sound alone.
-This version does not provide an editable composition or post-production assembly.
+
+In an agent that runs commands on your computer, the video model makes a clean
+picture and the hook line, captions, feature labels, the price, the CTA and the end card are added afterwards, exactly as written.
+You see the preview with them in place, and changing a word is a new render, not a new generation. The first
+time, the agent says what it needs to set up on your computer and asks before installing anything. In chat
+hosts the on-screen words are made by the video model.
+
+The person in the ad is first created as a multi-angle character image and shown to you. Once you accept it,
+it is used in every generation, revision and variant, so they stay the same person. With no photo, they are
+designed for your product and audience. From your own photos, the image is built from them and used together
+with them. It is listed in the plan with its cost, and you can skip it.
 
 Recommend duration to fit the script and follow the shared preview/full-quality approval workflow.
 Show authored scripts and planned video/request counts under the generation approval workflow.

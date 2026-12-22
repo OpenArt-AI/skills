@@ -27,5 +27,5 @@ feature labels and dialogue captions distinct. "No added text" can coexist with 
 resolve a genuine conflict with the requested visual outcome instead of erasing product identity.
 
 A logo reference is not a guarantee of exact generated lettering. Plan exact text explicitly where needed,
-inspect the actual result, and report errors. Do not defer essential correctness to an unspecified post-production
-stage. Consult [sequence and prompts](sequence-and-prompts.md) for placing text in the intended shot.
+inspect the actual result, and report errors. Where finishing is on, exact words such as a price, a code or
+a tagline are added after generation, and a logo comes from the user's own file. Consult [sequence and prompts](sequence-and-prompts.md) for placing text in the intended shot.

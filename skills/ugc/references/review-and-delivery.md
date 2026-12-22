@@ -21,11 +21,19 @@ Record timestamped evidence and accepted, rejected or unverified status for:
 
 Compare variants for unintended changes to creator, voice, product, setting and message. A nominally isolated
 hook change can alter the whole model output. Preserve accepted versions and identify the failed request before
-regenerating within scope; do not hide defects with invented post-production or missing required content.
+regenerating within scope; do not hide defects behind added graphics or by dropping required content.
 
 Return selected files or accessible links, version/clip order, exact dialogue mapping, prompts, model/settings,
 reference/task records and concise QA. For a clip set, label it unassembled. For unavailable playback, name the
 unchecked dimensions. A convincing simulation is not a verified customer testimonial or conversion improvement.
+
+Where finishing is on, review in two passes. First the generated picture, before anything is added: it is
+free of subtitles and stray lettering, and a take with burned-in text is generated again. Then the added
+layer, as [finishing on this machine](finishing-execution.md) describes: settle every added word, its timing
+and its place on the contact sheet before rendering, and after rendering confirm the file's duration, size
+and sound and look at one frame from its last second. A wrong or missing added word is corrected by a new
+render of the same picture. Deliver the rendered file first; the clean generations stay available alongside
+it.
 
 ## Creative intent check
 

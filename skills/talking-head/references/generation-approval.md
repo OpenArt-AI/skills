@@ -80,6 +80,15 @@ Use the lower-cost comparison only after checking actual configuration pricing. 
 "start with a lower-resolution preview" and explicitly leave the credit estimate unavailable.
 If the user approves generation without choosing a mode, use the stated Draft default; do not ask again.
 
+### When the plan includes character sheets
+
+A plan that creates [character sheets](character-sheet.md) is approved in two replies, so the user sees who
+is in the video before choosing how to spend on it. The reply that shows the plan quotes the sheets, says
+the video quote follows with them, and asks for the go-ahead on the plan and the characters. The reply that
+shows the finished sheets asks whether each character is right and carries the preview or full-quality
+choice above. The video starts after the user has answered that reply. A user who asked for generation
+without check-ins has the sheets made and shown and the video generated in the same turn.
+
 ### When high-quality delivery is already requested
 
 "You asked for a high-quality final video, so this plan uses Seedance 2.5 directly at [resolution].

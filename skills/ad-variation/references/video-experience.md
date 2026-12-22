@@ -17,10 +17,9 @@ related questions and reuse answers. Do not turn clarification into a compulsory
 
 Product-page URLs and social-video URLs are different inputs. Product pages can supply facts and image
 sources. For a YouTube, Instagram, X or other reference-video link, ask the user to upload the actual video
-through the host's supported attachment flow. This release does not implement or install a social-video
-downloader, scraping service or shared link-resolution API. Do not claim to have analyzed a video from its
-title, thumbnail or page text. Analyze accessible uploaded files across their complete picture and sound.
-If a reference cannot be obtained, resolve whether the user wants to proceed without it before claiming
+through the host's supported attachment flow. Do not claim to have analyzed a video from its title,
+thumbnail or page text. Analyze accessible uploaded files across their complete picture and sound. If a
+reference cannot be obtained, resolve whether the user wants to proceed without it before claiming
 reference-led work. Continue independent product research while the file is pending.
 
 ## Author the executable prompt and readable plan together
@@ -83,7 +82,7 @@ and creative quality complete in Draft; preview means a lower-resolution generat
 missing music, omitted demonstrations or an unfinished ending. Preserve an explicit aspect ratio; otherwise
 recommend a supported ratio from the placement in the same review instead of creating a separate gate.
 
-As of this workflow revision, the MCP catalog describes Draft at 480p and a same-video 1080p upgrade within
+The MCP catalog currently describes Draft at 480p and a same-video 1080p upgrade within
 7 days; direct 720p/1080p uses full Seedance 2.5. Recheck current capabilities and each result's upgrade offer.
 Do not promise a 720p Draft upgrade, unlimited eligibility or a cheaper total Draft-plus-upgrade bill.
 Quote actual request credits and upgrade credits when available; do not invent a price or discount.
@@ -99,7 +98,7 @@ and generate directly within scope. Prompt-only and analysis-only tasks never su
 
 Before submission, align plan/prompt version, actual model/mode, ratio, resolution, duration, count, audio,
 reference bindings and spending scope. Save submitted settings and job receipts; recover an outstanding job
-before submitting a replacement. Follow the host's result-card/wait/poll mechanism rather than inventing one.
+before submitting a replacement. Wait for each result the way the host provides for it.
 
 ## Preview, revision and upgrade
 
@@ -120,8 +119,3 @@ preview; it is not an upgrade. Direct full-quality generation skips the Draft st
 planning, authorization and review flow. For multi-clip edits, upgrade selected source clips and rebuild
 only through the skill's actual editing capability; a higher export resolution alone does not upgrade them.
 Keep preview and final resources, selected versions, authorization and review states distinct.
-
-## Integration boundary
-
-These instructions guide the agent; they do not implement a downloader, backend approval lock, budget
-enforcement, deterministic rendering or an upgrade API. Use actual host/tool capabilities and report gaps.

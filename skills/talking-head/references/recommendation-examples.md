@@ -1,16 +1,13 @@
-# Reference script: veggiekins' gochujang latte
+# Reference script: a creator's gochujang latte
 
 ## Source and how to read it
 
-Source: the supplied `Video by veggiekins [Best (1080p)] (1).mp4`, approximately 50.6 seconds,
-showing a gochujang latte associated with Oatly and Yaeji. This is an attributed reference transcript,
-not an original invented script or a new presenter testimonial. Study the complete thought and its
+Source: a food creator's recommendation video of about 50 seconds, showing a gochujang latte associated
+with Oatly and Yaeji. This is the transcript of a real creator's video, kept as a reference; it is not
+an original invented script or a new presenter testimonial. Study the complete thought and its
 connection to the demonstration before borrowing any technique.
 
-The reading copy below follows the automatic transcript, with punctuation, capitalization, number formatting and paragraph breaks normalized.
-Yaeji follows the visible Cafe Yaeji branding; the ASR rendered it as Yeji. One oat-milk occurrence and
-one later brand word remain uncertain and are explicitly marked. The bracketed notes are editorial,
-not spoken dialogue. This is not a hearing-verified verbatim transcript. The creator's personal history
+The reading copy below sets out what she says, lightly tidied for reading. The creator's personal history
 and taste judgments remain hers; they are not facts to transfer to a fictional speaker or another product.
 
 ## Complete script reading copy
@@ -23,10 +20,9 @@ and taste judgments remain hers; they are not facts to transfer to a fictional s
 > Edition oat milk, powdered sugar, vanilla, and a pinch of salt. For the gochujang vanilla base,
 > we're going to whisk the gochujang down until it's smooth and then add our vanilla bean syrup.
 >
-> First, the gochujang syrup. Looks spicy. Next, lots of ice, our Oatly Barista Edition
-> [oat milk: contextual correction of uncertain ASR], followed by espresso, and finally our salted
-> vanilla cold foam. Oh, one more thing, we got to add a sprinkle of gochugaru.
-> And that is the [unclear brand word in ASR] gochujang latte created in collaboration with Yaeji.
+> First, the gochujang syrup. Looks spicy. Next, lots of ice, our Oatly Barista Edition oat milk,
+> followed by espresso, and finally our salted vanilla cold foam. Oh, one more thing, we got to add
+> a sprinkle of gochugaru. And that is the gochujang latte created in collaboration with Yaeji.
 >
 > I think this is the first coffee I've had in like ten years, and it's actually not that spicy.
 > It just tastes like a vanilla latte with a kick. Let me know if you would try gochujang latte.
@@ -65,9 +61,9 @@ commercial requirements; choose content that makes people want to follow and und
   not suddenly switch to a detached sales command. A required purchase CTA can follow the same principle
   of continuity while preserving its actual wording.
 
-These are observations about language and visible context. Exact vocal emphasis, timbre and pause delivery
-have not been directly heard and verified. For a new performance, direct curiosity, concentration during
-preparation, and a considered reaction to the result as intentions, not as a claimed exact voice imitation.
+This reference teaches how the language and the visible action work together. For a new performance,
+direct curiosity, concentration during preparation and a considered reaction to the result as intentions;
+the aim is a person with their own reasons, not an imitation of this creator's voice.
 
 ## How the product demonstration supports the script
 
@@ -75,8 +71,7 @@ The visible sequence includes introducing the collaboration, ingredient/preparat
 assembly, a drink with changing layers, and the creator taking a sip before discussing it. The images help
 answer "what are we making, how does it come together, and what is she reacting to?" They are not generic
 product beauty shots placed between unrelated selling lines. The source is edited, not a single unbroken take.
-The transcript timings and sampled images do not establish precise word-to-cut synchronization or validate
-all recipe quantities and operations.
+Take from it how speech and picture share the work, not its cut timing or recipe quantities.
 
 Speech and image carry complementary information: the preparation makes the product's role concrete;
 the words explain curiosity, choice and subjective interpretation. For a different product, choose the

@@ -27,7 +27,7 @@ per-request model limits and measured generated duration.
 | Approved copy | Exact spoken content and requested pronunciation | Permission to shorten locked wording |
 
 For a real presenter, follow [presenter references](presenter-references.md): a speaking recording first,
-then good photos, then a character sheet rebuilt from a weak photo. When there is no recording, invite one
+then photos together with the character sheet built from them. When there is no recording, invite one
 in the response that presents the Script Plan, without holding the plan for it. Inspect useful ranges and
 live reference limits before selecting the upload. If no real identity is requested, direct an invented
 presenter. Keep voice identity separate from appearance and delivery style.
@@ -62,5 +62,6 @@ Before authoring, read [recommendation writing](recommendation-writing.md) and
 meaningful operations and reasons to choose or understand. Natural speech needs a developing thought, not
 just shorter sentences and a friendly tone. For educational work, use the same reasoning without forcing a sale.
 Keep all essential meaning in speech and the same presenter shot. Commercial facts should fit the explanation;
-list all planned native captions or labels in the Script Plan. Added text is optional and must respect a
-clean-footage request. No external captioning or post-production stage is included.
+list all planned captions or labels in the Script Plan. Added text is optional and must respect a
+clean-footage request. Where finishing is on, captions and labels are added after generation, exactly as
+written; where it is off, the generation makes them.

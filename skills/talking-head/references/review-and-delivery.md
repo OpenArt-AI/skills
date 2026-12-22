@@ -36,6 +36,14 @@ manifest with clip ID, order, exact dialogue, requested and measured duration, s
 task ID, settings/prompt location and QA findings. Keep the brief, script and full receipts alongside it when
 filesystem access permits. These are regeneration records, not an editable composition or deterministic rebuild.
 
+Where finishing is on, review in two passes. First the generated picture, before anything is added: it is
+free of subtitles and stray lettering, and a take with burned-in text is generated again. Then the added
+layer, as [finishing on this machine](finishing-execution.md) describes: settle every added word, its timing
+and its place on the contact sheet before rendering, and after rendering confirm the file's duration, size
+and sound and look at one frame from its last second. A wrong or missing added word is corrected by a new
+render of the same picture. Deliver the rendered file first, described as joined takes; the clean
+generations stay available alongside it.
+
 Clearly distinguish successful generation from completed review, and raw footage from an assembled advertisement.
 Never claim a single continuous performance or finished video when the delivery consists of separate clips.
 

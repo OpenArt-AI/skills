@@ -9,11 +9,13 @@ Several designed shots can belong to one generation request. Several requests do
 finished ad. Prefer a complete model-generated video when the live capability supports the requested scope.
 If a fixed duration or fidelity requirement cannot fit, explain the mismatch and resolve the output contract.
 Do not silently shorten locked content or present unassembled clips as a finished advertisement.
-Separate clips are appropriate when the user requests them or accepts that alternative; this workflow does
-not stitch them locally.
+Separate clips are appropriate when the user requests them or accepts that alternative. Where finishing is
+on, accepted clips are joined there into one file; where it is off, they are delivered as an ordered set.
 
 For continuity, record product/SKU, label orientation, object count, physical state, actor identity, wardrobe,
 location, lighting, color treatment, camera relationships, graphics style and audio character as relevant.
+Each person's accepted character sheet is a reference in every related take, revision and variant; see
+[characters](character-sheet.md).
 An object picked up must not duplicate; a closed product must not become open without an intended action.
 Inspect generated anchors before reusing them. A boundary image can guide visual continuation but cannot
 guarantee voice, music or physical continuity.

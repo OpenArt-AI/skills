@@ -57,8 +57,7 @@ verified public-site fact. When enough information is available, proceed without
 ## Learn relationships from an uploaded video
 
 For reference-video links on YouTube, Instagram, X or similar services, request the video file through the
-host's supported attachment flow. This release does not download social-video links, install downloaders
-or maintain a link-resolution API. A page title, thumbnail or transcript alone is not full video analysis.
+host's supported attachment flow. A page title, thumbnail or transcript alone is not full video analysis.
 Analyze the uploaded file using the skill's reference guide; mark missing audio or visual access honestly.
 The [shared video experience](video-experience.md) governs missing-reference handling.
 

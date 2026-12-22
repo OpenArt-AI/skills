@@ -21,7 +21,7 @@ instead of silently rewriting it. Keep the face, useful action and product reada
 Design words and action together. Let the image supply tangible context while the words raise the relevant
 question or explain the consequence. Use captions when the commissioned format supports them; choose exact
 wording in the Script Plan and prompt. Clean PGC footage may intentionally have no added text: retain the
-product and opening action, record "no added on-screen text," and do not promise post-production captions.
+product and opening action, and record "no added on-screen text."
 
 ## Make the next thought pay off the first
 

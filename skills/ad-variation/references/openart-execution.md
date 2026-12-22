@@ -54,8 +54,15 @@ of the same length and one more charge.
 
 ## Ad variation bindings
 
-- Pass the presenter's photos or speaking recording as `element2video` references, named by role and order
+- Pass the presenter's photos with their character sheet, or their speaking recording, as `element2video`
+  references, named by role and order
   ("the presenter in Video 1"). Use `image2video` only when the take must open on that exact photo.
+- A presenter created for new material gets a character sheet under [characters](character-sheet.md):
+  `openart_generate_image` with GPT Image 2.6 Sunburst, mode `text2image` from a written design or
+  `image2image` with the user's photos in `visualReferences`, and `aspectRatio` `16:9`. Pass the accepted
+  sheet, together with the user's own photos of that person, in the `visualReferences` of every video
+  request that includes them, name them under the person in the prompt, and count each sheet in the plan and
+  the quote.
 - Photos and video references do not supply a voice. When the presenter's voice must carry over and the model's
   `elementTypes` include `audio`, add a clean recording of it, such as the audio track of their speaking video,
   as an audio element (2 to 30 seconds on Seedance 2.5) and name the speaker: "the presenter in Video 1 speaks
@@ -65,8 +72,11 @@ of the same length and one more charge.
   request. A longer passage is several requests joined in the edit.
 - OpenArt makes sound only inside a generated video, through `generateAudio`; it has no separate speech, music or
   sound-effect generation. Music added in the final mix needs a supplied or licensed track.
-- No OpenArt tool trims, joins, captions, mixes or renders an edit. Those use the editing tools where the agent
-  runs, under [capability selection](../guides/execution/capability-selection.md).
+- No OpenArt tool trims, joins, captions, mixes or renders an edit. Where finishing is on,
+  [finishing on this machine](finishing-execution.md) does these after generation: generate each picture
+  without added text, leave added words out of the prompt, and state once that the frame carries no
+  subtitles, captions, titles or graphic overlays. Where it is off, those use the editing tools where the
+  agent runs, under [capability selection](../guides/execution/capability-selection.md).
 - A language version of an accepted take can use `dub-video`; ask which languages and quote per language.
   It translates existing speech only: captions and on-screen text stay in the source language, and a new
   script in another language is a new generation.
@@ -76,3 +86,4 @@ of the same length and one more charge.
   into OpenArt through the upload route above and resize it whole, then lay out captions and graphics for
   each ratio in the edit. Resizing clip by clip changes the surroundings at every cut, and text added before
   the resize keeps its old size and position.
+  Upload each rendered file yourself from its path on this machine; the user does not need to attach it.

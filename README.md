@@ -120,6 +120,7 @@ OpenArt signs in through my browser with OAuth, so skip API keys. When you finis
 | `product-listing-video` | Videos for product-detail galleries such as Amazon listings |
 | `shot-plan` | Videos that are not ads: short films, short dramas, animation, comedy, mood pieces and explainers |
 | `video-resize` | An existing video in another aspect ratio, such as 9:16 for TikTok or 16:9 for YouTube, using the same workflow as `shot-plan` |
+| `character-sheet` | One image of a person or character from several angles, used to keep them the same across videos, using the same workflow as `shot-plan` |
 
 Each skill plans the script and shots with you, quotes the credits, and generates with Seedance
 through OpenArt after you approve. Plain image and video requests need no skill.

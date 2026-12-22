@@ -25,7 +25,8 @@ Build each complete prompt around:
 4. Exact dialogue in the commissioned language, separated from instructions and pronunciation guidance.
 5. Supported duration, natural pace, brief lead/tail room, and complete sentence endings.
 6. Clean-footage constraints: presenter only, continuous take, native spoken audio, no B-roll, cutaways,
-   generated subtitles, overlays, title cards or graphic logos.
+   generated subtitles, overlays, title cards or graphic logos. Where finishing is on and captions are
+   planned, frame the presenter with the calm area of the frame they need.
 7. Native audio direction: speech and useful room/product sounds, plus fitting light background music or an
    intentional unscored choice, its balance with the voice and its ending. See [music and sound](music-and-sound.md).
 

@@ -32,19 +32,23 @@ than forcing faster speech or mechanical emphasis. Preserve useful room tone ins
 Shape an unobtrusive entry and complete ending within the take. Avoid a loud finish, abrupt loop restart or
 truncated cue at the last word. Use qualitative energy and mix relationships rather than default BPM, fixed
 decibels, mandatory instruments or arbitrary fade lengths. A continuous musical bed does not authorize cuts,
-B-roll, graphical additions or any other change to the continuous-presenter boundary.
+B-roll or any other change to the continuous-presenter boundary.
 
 ## Generate and verify the intended sound
 
 Put a concise music decision into the treatment and each full generation prompt: presence or deliberate absence,
 emotional character, pulse/texture, balance with voice and meaningful sounds, and ending behavior. Keep it separate
 from exact dialogue. Check the live model's native audio support and supported controls; do not invent a BGM
-toggle or disable all audio to suppress unwanted music. Music must be generated inside the original clip.
-This skill does not add an external track, remix or assemble footage in post-production.
+toggle or disable all audio to suppress unwanted music. Music is generated inside the original clip.
+Where finishing is on, a music file the user supplies can also be laid under the finished video, as
+[finishing craft](finishing-craft.md) describes.
 
 For separate takes, carry the same musical character when appropriate, but do not promise identical tracks,
-seamless music across clips or isolated stems. If a later edit requires dry dialogue, follow that output request
-and preserve the reason for omitting music. Do not claim the generated mixed audio can be cleanly separated.
+seamless music across clips or isolated stems. Independently generated beds change at every join, so when
+finishing will join several takes into one file, decide the music with the cuts in mind: unscored takes join
+cleanly, and a music file the user supplies can run under the whole video. State the choice in the plan.
+If a later edit requires dry dialogue, follow that output request and preserve the reason for omitting
+music. Do not claim the generated mixed audio can be cleanly separated.
 
 Listen to each complete result for actual music presence, fit, speech clarity, competing vocals, unwanted level
 changes and a complete ending. Confirm silence from music when an unscored take was chosen. Missing planned BGM

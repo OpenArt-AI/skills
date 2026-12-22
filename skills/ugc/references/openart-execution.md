@@ -54,8 +54,19 @@ of the same length and one more charge.
 
 ## UGC bindings
 
-- Pass the product photo and any creator photo as `element2video` references and name each by role and order.
-  Use `image2video` only when the user wants their exact photo to open the video.
+- OpenArt has no tool that adds captions, titles or an end card, or joins clips. Where finishing is on,
+  [finishing on this machine](finishing-execution.md) does these after generation: generate the picture
+  without added text, leave added words out of the prompt, and state once that the frame carries no
+  subtitles, captions, titles or graphic overlays.
+- Pass the product photo, the creator's character sheet and any creator photo as `element2video` references
+  and name each by role and order. Use `image2video` only when the user wants their exact photo to open the
+  video.
+- The creator, and any other person the viewer follows, gets a character sheet under
+  [characters](character-sheet.md): `openart_generate_image` with GPT Image 2.6 Sunburst, mode `text2image`
+  from a written design or `image2image` with the user's photos in `visualReferences`, and `aspectRatio`
+  `16:9`. Pass the accepted sheet, together with the user's own photos of that person, in the
+  `visualReferences` of every video request that includes them, name them under the person in the prompt,
+  and count each sheet in the plan and the quote.
 - A creator photo supplies appearance, not a voice. When the user supplies a voice recording and the model's
   `elementTypes` include `audio`, add it as an audio element (2 to 30 seconds on Seedance 2.5) and say which
   person speaks with it. Reuse that audio for related takes. Review the result; this is not guaranteed cloning.

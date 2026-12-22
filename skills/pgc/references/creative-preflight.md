@@ -69,4 +69,4 @@ product handling. Direct reactions to ideas rather than a uniform tiny hand gest
 Image-only example: in a stable desk shot, the presenter states one buying question, looks at the product to
 identify a visible detail, lifts the closed item closer when explaining that detail, and returns attention to
 the viewer for the answer. Use a fictional presenter if appropriate; a reference performance is optional.
-The deliverable remains independent presenter footage, not an assembled finished advertising edit.
+Every generated clip remains continuous presenter footage; supporting shots and montage stay outside this skill.

@@ -1,6 +1,6 @@
 ---
 name: product-listing-video
-description: Create, adapt or revise product listing videos through OpenArt MCP, especially Amazon-style product-detail media galleries alongside product images. Use for product overview, detail, usage and feature demonstrations that help shoppers evaluate the exact item or SKU. Includes intake, reference analysis, product evidence, sequence design, generation and review. Marketplace placement and current specifications are verified per brief; this is not an off-site performance-ad workflow. No local post-production is required.
+description: Create, adapt or revise product listing videos through OpenArt MCP, especially Amazon-style product-detail media galleries alongside product images. Use for product overview, detail, usage and feature demonstrations that help shoppers evaluate the exact item or SKU. Includes intake, reference analysis, product evidence, sequence design, generation and review. Marketplace placement and current specifications are verified per brief; this is not an off-site performance-ad workflow.
 ---
 
 # OpenArt Product Listing Video
@@ -25,6 +25,20 @@ high-quality/full-quality delivery defaults directly to Seedance 2.5. Reuse clea
 approval waiver. These shared rules own the experience flow across every video and variant.
 For presenter-led promotions, also read [opening hooks](references/opening-hooks.md): establish relevance
 in the first 3–5 seconds and show the product from the first image without forcing a spoken brand pitch.
+
+Before the Script Plan fixes any on-screen text or clip count, read section 1 of
+[finishing on this machine](references/finishing-execution.md), which says whether this video uses
+finishing. When it does, read the rest of it, and [finishing craft](references/finishing-craft.md) before
+building the added layer. When finishing needs its one-time setup on this computer, ask for it in the Script
+Plan review and generate once the tools work, as section 2 of that guide describes.
+
+A model or demonstrator the viewer follows, when the video shows one, gets a character sheet: a generated
+image of them from several angles, made before the video and used as a reference in every generation,
+revision and variant, so they stay the same person. Before showing the Script Plan, read
+[characters](references/character-sheet.md). When the user gave no image of them, design the person for this
+product and its buyer and generate the sheet from text. When they gave photos, build the sheet from the
+photos and use both together. Say it in one sentence in the Script Plan review, generate the sheets after
+the user's go-ahead, and ask the preview or full-quality choice in the reply that shows them.
 
 Read the entrypoint and these shared workflow guides, then follow the relevant references linked below.
 Supporting Markdown is loaded on demand, not automatically in full. Read reference-analysis guides
@@ -78,8 +92,11 @@ quantity and variant ownership.
 Apply [OpenArt execution](references/openart-execution.md), read while planning. Resolve live capabilities and real
 references; generate the requested video within scope, or honor an explicit prompt-only/analysis request.
 
-The output is a model-generated product video with requested shots, sound and graphics inside the result.
-No Hypit, local compositing, stitching or promised later typography repair is part of the workflow.
+Where finishing is on, the generation makes the product shots and sound as a clean picture, and feature
+callouts, dimensions, specification text and any closing card are laid over it afterwards, exactly as
+written. Show the preview with that layer in place, and finish the upgraded picture for delivery with the
+same page; only the picture file changes. A video with no added words is delivered as generated. Where
+finishing is off, the requested shots, sound and graphics are all made by the generation.
 If exact dimensions, spelling, mechanics or source preservation cannot be achieved, identify the gap rather
 than quietly removing the requirement.
 

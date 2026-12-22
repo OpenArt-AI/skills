@@ -9,8 +9,8 @@ Several designed shots can belong to one generation request. Several requests do
 finished ad. Prefer a complete model-generated video when the live capability supports the requested scope.
 If a fixed duration or fidelity requirement cannot fit, explain the mismatch and resolve the output contract.
 Do not silently shorten locked content or present unassembled clips as a finished advertisement.
-Separate clips are appropriate when the user requests them or accepts that alternative; this workflow does
-not stitch them locally.
+Separate clips are appropriate when the user requests them or accepts that alternative. Where finishing is
+on, accepted clips are joined there into one file; where it is off, they are delivered as an ordered set.
 
 For continuity, record product/SKU, label orientation, object count, physical state, actor identity, wardrobe,
 location, lighting, color treatment, camera relationships, graphics style and audio character as relevant.
@@ -35,5 +35,7 @@ does not guarantee a controlled visual experiment. Do not claim conversion or pr
 Track who holds the phone, which hands are available, where the product was set down and its current state.
 A shot change must not duplicate an object or reset an opened package without an intended action.
 Keep creator identity, wardrobe, voice direction and practical light consistent across related takes.
+The creator's accepted character sheet is a reference in every related take, revision and variant; see
+[characters](character-sheet.md).
 For alternate openings, distinguish independently reusable raw takes from a complete regenerated video;
 keep the underlying product fact and approved body explicit, and report unintended performance changes.

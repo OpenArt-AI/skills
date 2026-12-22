@@ -22,8 +22,11 @@ references together.
 ## Experience and output
 
 A video you recorded of yourself speaking, even a quick phone selfie, is the best reference for a video of
-you: add it, with a voice recording if you want your own voice. From photos alone the skill uses a good
-photo directly, rebuilds a weak one as a character sheet first, and asks whether you have a recording.
+you: add it, with a voice recording if you want your own voice. From photos alone, or with no picture of
+the presenter, the presenter is first created as a multi-angle character image and shown to you; once you
+accept it, it is used in every generation and revision, together with your photos, so the presenter stays
+the same person. It is listed in the plan with its cost, and you can skip it. The skill also asks whether
+you have a recording.
 Product-page URLs can supply facts and product-image sources; upload actual reference-video files for
 analysis. Social-video URL downloading is not included. Read the [shared workflow](references/video-experience.md).
 Full model prompts and readable Script Plans are authored together before generation approval. All planned
@@ -35,9 +38,15 @@ Promotional takes normally include fitting light native BGM; deliberate unscored
 requests preserve speech and useful ambience without music.
 
 Receive the selected original video, prompt/plan version, settings, reference/task records and review status.
-Long scripts may require an agreed set of ordered independent takes. This skill does not assemble those
-takes, add B-roll, repair graphics in post or return an editable timeline. Native captions are optional and
-planned explicitly; clean-footage requests omit them. Generated media must be inspected to establish quality.
+Long scripts may require an agreed set of ordered takes. Captions are optional and planned explicitly;
+clean-footage requests omit them. B-roll belongs to other workflows. Generated media must be inspected to
+establish quality.
+
+In an agent that runs commands on your computer, the video model makes a clean
+picture and captions that follow the speech, a name line, key-point labels and the CTA are added afterwards, exactly as written, with the takes of a longer speech joined into one file.
+You see the preview with them in place, and changing a word is a new render, not a new generation. The first
+time, the agent says what it needs to set up on your computer and asks before installing anything. In chat
+hosts the on-screen words are made by the video model.
 
 Detailed scripts and timecoded prompts are developed as creative drafts by default. The skill extracts the
 intended message, preserves required facts/keywords and improves the writing or visual argument before

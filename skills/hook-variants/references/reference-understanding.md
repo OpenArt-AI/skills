@@ -30,7 +30,7 @@ contract. A fresh generation is not proof of source preservation.
 Save source IDs, inspected ranges, relevant frame timestamps, observations and unresolved questions.
 If audio, playback, an image or a source URL cannot be accessed, say exactly what was inspected. Do not claim
 full audiovisual understanding from contact sheets. Continue usable analysis while identifying material gaps.
-No specific transcription engine, Hypit project or storyboard generation is required for reference analysis.
+No specific transcription engine or storyboard generation is required for reference analysis.
 
 ## Type-specific reading
 

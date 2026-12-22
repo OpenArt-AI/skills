@@ -3,7 +3,8 @@
 Disable background music throughout the base ad, every replacement hook and every assembled deliverable,
 including Draft previews. Do not add a bed, song, rhythmic backing or musical CTA sting. State this in the
 Script Plan and each prompt; use a supported music control if one exists, without inventing a field.
-Keep speech enabled when required. This scoped policy does not change other advertising skills.
+Keep speech enabled when required. This scoped policy does not change other advertising skills, and it
+holds where finishing is on: no music is laid under any version there.
 
 Use natural speech, useful product sounds and appropriate room ambience. Silence can be intentional.
 Do not substitute a rhythmic effects track for prohibited BGM. Design pace through argument, delivery,

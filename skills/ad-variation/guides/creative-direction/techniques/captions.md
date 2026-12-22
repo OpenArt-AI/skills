@@ -11,3 +11,6 @@ Keep caption content and timing in a simple subtitle file or timing record suita
 For active-word coloring, test overlap and gaps at frame boundaries. A phrase can remain visible across a short pause while no word is active. If the selected design tracks a face or object, obtain real tracking evidence or author reviewed position curves; do not label a static guessed location as tracking.
 
 Render sample phrases including the longest line and accented or non-Latin characters before the final export. Check font loading, glyph coverage, wrapping, shadow/outline, contrast over both presenter and B-roll, and whether line changes distract from the message. Then review continuous playback for synchronization and readability.
+
+Where finishing is on, [finishing craft](../../../references/finishing-craft.md) gives starting sizes and
+positions for whatever this page leaves open; a choice made here or taken from the reference comes first.

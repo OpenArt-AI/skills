@@ -38,8 +38,10 @@ Do not impose universal BPM, instruments, loudness numbers or a fixed fade durat
 Include a compact sound direction in the treatment and every independently submitted prompt: music present or
 deliberately absent, its mood/pulse/texture, its relationship to voice and product sounds, and its ending behavior.
 Keep musical instructions outside the spoken script. Discover actual native audio support and use supported
-settings; do not invent a separate BGM parameter. Music is generated inside the returned video, not promised as
-a later local soundtrack edit. If the selected route cannot supply the planned audio, surface that limitation.
+settings; do not invent a separate BGM parameter. Music is generated inside the returned video.
+Where finishing is on, a music file the user supplies can also be laid under the finished video, as
+[finishing craft](finishing-craft.md) describes. If the selected route cannot supply the planned audio, surface that
+limitation.
 
 Listen to the full result. Verify that planned music is actually audible, suits the scene, leaves words clear,
 and enters and ends coherently; also check that intentional unscored passages remain unscored. An audio stream,

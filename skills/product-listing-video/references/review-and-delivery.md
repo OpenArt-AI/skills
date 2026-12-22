@@ -35,7 +35,14 @@ performance beyond supplied evidence.
 For corrections, identify whether the source, claim, angle, prompt, reference binding or setting caused the
 problem. Change the relevant request within authorized scope and review the entire returned video again.
 Do not silently delete required labels or use decorative effects to conceal a malformed product.
-No deferred post-production repair is assumed.
+
+Where finishing is on, review in two passes. First the generated picture, before anything is added: it is
+free of subtitles and stray lettering, and a take with burned-in text is generated again. Then the added
+layer, as [finishing on this machine](finishing-execution.md) describes: settle every added word, its timing
+and its place on the contact sheet before rendering, and after rendering confirm the file's duration, size
+and sound and look at one frame from its last second. A wrong or missing added word is corrected by a new
+render of the same picture. Deliver the rendered file first; the clean generations stay available alongside
+it.
 
 Deliver selected videos with clear SKU/version labels, complete prompts, reference/settings/task records,
 and concise QA. Keep rejected and unverified candidates distinct from accepted results.

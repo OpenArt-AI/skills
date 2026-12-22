@@ -14,7 +14,8 @@ and what they see next. Shot design cannot rescue a scene that does not yet work
   from something. The camera may hold still while a person, an object or the light moves.
 - **Light and colour,** where they change or carry meaning.
 - **Sound.** The exact spoken words in this shot, the sound of the place, and what the music is doing.
-- **On-screen text,** in its exact wording, with roughly when it appears.
+- **On-screen text,** in its exact wording, with roughly when it appears. Where finishing is on, mark each
+  piece `in picture` or `added`, and say where in the frame an added line sits.
 
 ## Fit the action to the seconds
 
@@ -43,6 +44,8 @@ that fits within one request is made as one request.
 2. The identities that must hold: people, places, objects.
 3. The visual world: photography, light, colour, material.
 4. The shots in time order, with camera, action, transitions, exact speech, exact on-screen text and sound.
+   Where finishing is on, only `in picture` text goes here; for an `added` line, describe the calm area of
+   the frame it will sit on.
 5. Where the music goes, and how picture and sound resolve at the end.
 6. Only the exclusions this film needs.
 
@@ -57,6 +60,7 @@ Scale it to the job: a ten-second film needs a few lines.
 Form: 30s, 9:16, English, Seedance 2.5 Draft preview
 Core: one sentence.
 People and voices: who appears, who speaks, and the traits that identify them.
+Characters: Maya, a multi-angle character image designed for this film; Tim, one made from your photo.
 Must appear: names, numbers and wording, exactly as they will be used.
 Assumptions: the decisions made for you, in one line.
 
@@ -64,7 +68,11 @@ Assumptions: the decisions made for you, in one line.
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0-4s | ... | Close-up, slow push in | She: "..." / rain | none |
 
-Generation: 1 request, preview about N credits; the upgrade to 1080p is quoted with the preview.
+Generation: 2 character images, about N credits; then 1 request, preview about N credits; the upgrade to
+1080p is quoted with the preview.
 ```
+
+The `Characters` line and the character images in `Generation` appear when the film has people or
+characters the viewer follows; see [characters](character-sheet.md).
 
 For a story with several scenes, a short scene-by-scene outline can precede the table.

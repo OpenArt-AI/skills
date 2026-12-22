@@ -22,8 +22,9 @@ Example structure, adapted to actual evidence: a phone rests near a kitchen coun
 referenced bag, opens the documented pocket, points to its visible opening and sets it down while explaining
 that detail. The exact words come from the brief/evidence, not an invented purchase story or performance claim.
 
-If captions are requested, specify exact copy, language, placement and approximate timing separately from speech.
-Do not assume the model will spell or time them correctly, and do not promise later typography repair.
+If captions are planned, specify exact copy, language, placement and approximate timing separately from speech.
+Where finishing is on, they stay out of the prompt and are added afterwards exactly as written. Where the
+generation makes them, check their spelling and timing in the result.
 Generate an identity or scene still only when needed; inspect face, hands, product and framing before reuse.
 
 ## Show the script as an ad before converting it to model direction

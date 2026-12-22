@@ -58,5 +58,7 @@ Before authoring, read [recommendation writing](recommendation-writing.md) and
 [latte reference script](recommendation-examples.md). Connect the listener's actual situation to supported details,
 meaningful operations and reasons to choose or understand. Natural speech needs a developing thought, not
 just shorter sentences and a friendly tone. For educational work, use the same reasoning without forcing a sale.
-Keep all essential meaning in speech and the same presenter shot. Commercial facts should fit the explanation;
-required on-screen cards conflict with this clean-footage output and must be resolved explicitly.
+Keep all essential meaning in speech and the same presenter shot. Commercial facts should fit the explanation.
+Where finishing is on, captions and the on-screen words the brief requires are added after generation and
+listed in the Script Plan, exactly as written; where it is off, required on-screen cards conflict with this
+clean-footage output and must be resolved explicitly.

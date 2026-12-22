@@ -23,6 +23,14 @@ Deliver the complete video and requested variants through usable file links, wit
 
 Show the actual media through the host's supported preview and provide a usable file link. Identify the accepted version and variants clearly. Keep review notes and unresolved defects separate from final filenames. State exactly what was verified and what still needs human or unavailable-tool review; avoid turning a renderer success into an unearned quality claim.
 
+Where finishing is on, review in two passes. First the generated picture, before anything is added: it is
+free of subtitles and stray lettering, and a take with burned-in text is generated again. Then the added
+layer, as [finishing on this machine](../../references/finishing-execution.md) describes: settle every added
+word, its timing and its place on the contact sheet before rendering, and after rendering confirm the file's
+duration, size and sound and look at one frame from its last second. A wrong or missing added word is
+corrected by a new render of the same picture. Deliver the rendered file first; the clean generations stay
+available alongside it.
+
 ## Creative intent check
 
 Play the whole result and record timestamped findings: does it develop as planned, does the person
