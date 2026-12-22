@@ -17,9 +17,20 @@ references together.
 
 ## Output and boundaries
 
-Receive a model-generated creator video, prompts, reference/settings/task records and audiovisual QA.
+Receive the finished creator video, prompts, reference/settings/task records and audiovisual QA.
 For explicit prompt-only requests, receive the plan and complete prompt without generation.
-Separate generated clips are delivered only when requested or agreed; they are not automatically assembled.
+Separate generated clips are delivered only when requested or agreed.
+
+In an agent that runs commands on your computer, the video model makes a clean
+picture and captions, labels, the offer and the CTA are added afterwards, exactly as written.
+You see the preview with them in place, and changing a word is a new render, not a new generation. The first
+time, the agent says what it needs to set up on your computer and asks before installing anything. In chat
+hosts the on-screen words are made by the video model.
+
+The creator is first created as a multi-angle character image and shown to you. Once you accept it, it is
+used in every generation, revision and variant, so the creator stays the same person. With no photo, the
+creator is designed for your product and audience. From your own photos, the image is built from them and
+used together with them. It is listed in the plan with its cost, and you can skip it.
 
 UGC uses ordinary settings, phone-style framing, natural pauses and plausible interaction. PGC uses more
 deliberate camera/lighting setups and structured on-camera presentation. Neither is defined by poor versus good
@@ -29,8 +40,8 @@ A sparse ad brief becomes a tailored creator recommendation with specific everyd
 and naturally integrated commercial requirements. The listener should understand why the product matters. Choose duration to fit the script. Show the authored script and counts
 before generating, following the shared preview/full-quality workflow. Speech follows the
 requested language. Normally include fitting light background music; unscored formats and explicit no-music
-requests take priority. Captions follow the brief. No Hypit, local post-production or guaranteed
-performance uplift is included.
+requests take priority. Captions follow the brief. A creative hypothesis is not a measured performance
+uplift.
 
 ## Shared creation experience
 

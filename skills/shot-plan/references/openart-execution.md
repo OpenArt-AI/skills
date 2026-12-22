@@ -55,8 +55,14 @@ of the same length and one more charge.
 ## Film bindings
 
 - Pass people, places and objects as `element2video` references and name each by role and order. When a
-  recurring person or place has no image, make one with `openart_generate_image`, inspect it, reuse it in
-  every request that includes them, and count it in the plan and the quote.
+  recurring place or object has no image, make one with `openart_generate_image`, inspect it, reuse it in
+  every request that includes it, and count it in the plan and the quote.
+- A person or character the viewer follows gets a character sheet under [characters](character-sheet.md):
+  `openart_generate_image` with GPT Image 2.6 Sunburst, mode `text2image` from a written design or
+  `image2image` with the user's images in `visualReferences`, and `aspectRatio` `16:9`. Pass the accepted
+  sheet, together with the user's own images of that person, in the `visualReferences` of every video
+  request that includes them, name them under the character in the prompt, and count each sheet in the plan
+  and the quote.
 - A film within the form's `duration` range is one request with its shots written into that prompt; Seedance
   2.5 currently allows 4 to 30 seconds per request.
 - When the film must open on an exact picture, use `image2video` with it as `startFrame`; add `endFrame`
@@ -66,8 +72,11 @@ of the same length and one more charge.
   beside the base references. To continue one unbroken action, use `image2video` with the earlier segment's
   final frame as `startFrame`. No tool extends an existing video.
 - OpenArt has no tool that trims, joins, adds titles or subtitles, mixes sound or lays music under a film.
-  Joining segments uses this environment's editing tools; without them the delivery is the segments in
-  order. Say which before quoting.
+  Where finishing is on, [finishing on this machine](finishing-execution.md) does these after generation.
+  Elsewhere, joining segments uses this environment's editing tools; without them the delivery is the
+  segments in order. Say which before quoting.
+- With finishing on, generate the picture without added text: leave added words out of the prompt and
+  state once that the frame carries no subtitles, captions, titles or graphic overlays.
 - For an accepted shot of up to 8 seconds (240 frames), `relight-video` changes its light or mood and
   `replace-background` its scene, keeping the motion. A different action or a longer shot is a new generation.
 - A video the user already has can be given another ratio without a script or a Shot Plan: bring it in

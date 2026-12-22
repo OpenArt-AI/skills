@@ -107,4 +107,4 @@ of paid generation or invention of claims.
 Before presentation, review writing independently of performance adjectives: can the viewer understand
 why the detail matters, does each beat advance the thought, does the opening get a real payoff, and are
 all required messages still present? Faithful facts plus deliberate genre-specific writing is the goal.
-Changing every line is not a success criterion, and documentation changes do not prove better A/B results.
+Changing every line is not a success criterion.

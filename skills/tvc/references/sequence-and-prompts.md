@@ -28,7 +28,8 @@ A single-paragraph prompt is appropriate when requested; it must retain the nece
 
 For requested brand graphics, state accurate content, placement, hierarchy, entrance, readable hold and exit.
 Treat a wordmark as an identity asset rather than a generic font substitution. Keep physical packaging text
-distinct from an added title. Do not leave essential typography for an unspecified post-production step.
+distinct from an added title. Where finishing is on, added titles stay out of the prompt and are laid over
+the picture afterwards from this specification.
 
 Use a generated starting image or storyboard only when it serves a real dependency and the selected mode
 can consume it appropriately. Keep any storyboard consistent with the final sequence; it is not automatically

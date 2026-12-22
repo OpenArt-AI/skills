@@ -19,7 +19,10 @@ Assemble the full prompt with:
 
 When a graphic is used, describe its triggering action, precise content/shape, target detail or position,
 entrance, stable hold, tracking if needed, and exit. State whether it is an overlay or a physical event.
-Do not write only "add stickers in post" or imply that generated tracking and spelling are guaranteed.
+A note such as "add stickers later" is not a plan: the plan carries this full specification wherever the
+graphic is made. Where finishing is on, an overlay is built after generation; keep it out of the prompt,
+and describe there only the calm area and the hold it needs. Where the generation makes it, check its
+tracking and spelling in the result.
 Keep important product/face/action regions visible and respect verified placement requirements.
 
 For a graphic-led demonstration, relate every word or marker to the visible action. For example, a named

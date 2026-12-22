@@ -36,7 +36,9 @@ and qualitative energy rather than universal BPM, instruments, decibels or fade 
 Include music presence or deliberate absence, mood/pulse/texture, relationship to narration and product sounds,
 and ending behavior in the treatment and complete generation prompt. Keep instructions separate from spoken
 or visible copy. Verify the selected model supports the intended native audio and use only supported settings.
-This workflow generates sound inside the video; it does not add a local soundtrack or mixing stage. If the
+This workflow generates sound inside the video.
+Where finishing is on, a music file the user supplies can also be laid under the finished video, as
+[finishing craft](finishing-craft.md) describes. If the
 route cannot deliver the chosen sound, resolve or report that limitation rather than silently omitting it.
 
 Listen to the complete returned video. Check that planned music exists, fits the product, preserves speech

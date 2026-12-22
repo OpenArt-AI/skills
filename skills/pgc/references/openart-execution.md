@@ -54,12 +54,22 @@ of the same length and one more charge.
 
 ## Presenter bindings
 
-- Pass the presenter's headshot or recording as `element2video` references. Use `image2video` only when the take
+- Pass the presenter's headshot with their character sheet, or their recording, as `element2video` references.
+  Use `image2video` only when the take
   must open on that exact photo.
+- The presenter gets a character sheet under [characters](character-sheet.md): `openart_generate_image` with
+  GPT Image 2.6 Sunburst, mode `text2image` from a written design or `image2image` with the user's photos in
+  `visualReferences`, and `aspectRatio` `16:9`. Pass the accepted sheet, together with the user's own photos
+  of that person, in the `visualReferences` of every video request that includes them, name them under the
+  person in the prompt, and count each sheet in the plan and the quote.
 - Photos and video references do not supply a voice. When the user supplies a voice recording and the model's
   `elementTypes` include `audio`, add it as an audio element (2 to 30 seconds on Seedance 2.5) and name the
   speaker: "the presenter in Image 1 speaks with the voice in Audio 1". Repeat the same identity and audio
   references in every clip. Review the result; this is not guaranteed cloning.
+- OpenArt has no tool that adds captions, titles or an end card, or joins clips. Where finishing is on,
+  [finishing on this machine](finishing-execution.md) does these after generation: generate the picture
+  without added text, leave added words out of the prompt, and state once that the frame carries no
+  subtitles, captions, titles or graphic overlays.
 - Read the form's `duration` range before dividing speech; Seedance 2.5 currently allows 4 to 30 seconds per
   request. Split at complete thoughts under [segmentation and continuity](segmentation-and-continuity.md).
 - A language version of an accepted take can use `dub-video`; ask which languages and quote per language.

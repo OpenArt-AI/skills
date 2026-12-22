@@ -33,7 +33,9 @@ whether music is a variable or a constant; matching directions do not guarantee 
 Include music presence or deliberate absence, character, balance with voice/product sounds and ending in the
 treatment and every complete model prompt. Keep these directions outside exact dialogue. Discover actual native
 audio support and configure only supported fields; do not invent a dedicated BGM parameter. Generate music
-inside the returned video, without promising external soundtrack assembly or local mixing in this workflow.
+inside the returned video.
+Where finishing is on, a music file the user supplies can also be laid under the finished video, as
+[finishing craft](finishing-craft.md) describes.
 Resolve an unsupported audio treatment instead of silently dropping it.
 
 Listen to the entire output for actual music presence, product/tone fit, clear words, competing vocals, level

@@ -44,8 +44,8 @@ or fear of generation errors does not justify them.
 Resolve factual or feasibility uncertainty with evidence, a focused question or an appropriate
 positive action plan. Do not expand an unknown mechanism into a motion ban for the whole film.
 Describe what should happen, then remove unnecessary negative direction. Format boundaries still
-apply: describe a continuous presenter take positively for PGC, without freezing the person,
-product, gaze or emotion. No external editing does not prohibit model-native cuts.
+apply: where the format is one continuous presenter take, describe that take positively, without
+freezing the person, product, gaze or emotion. No external editing does not prohibit model-native cuts.
 
 Check what the viewer learns and why each beat is worth watching. If prohibitions or holds erase
 progression, revise before submission. Follow explicitly requested static frames, no-cut takes or
@@ -67,7 +67,8 @@ If the complete hook is the variable, its picture, action, framing and delivery 
 concept. Do not call that a wording-only test or silently reduce it to a locked product still plus new speech.
 
 Fixed body means reusing the accepted base body as actual media in downstream assembly. It does not mean
-freezing the newly generated hook. Local assembly is part of this skill. If it is unavailable, explain that
+freezing the newly generated hook. Local assembly is part of this skill, done in finishing where it is on.
+If it is unavailable, explain that
 capability gap before generation rather than presenting isolated hook clips as finished variants.
 
 Image-only example: one hook introduces the recognizable closed product through a hand entering frame and

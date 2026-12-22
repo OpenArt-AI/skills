@@ -16,7 +16,8 @@ passage's own intention instead of imposing identical expressions or start poses
 Carry the selected music character and voice-to-music balance into each prompt, or preserve the reason for
 unscored takes. Independently generated clips do not guarantee the same track or seamless musical continuity.
 
-Prefer approved original identity/performance references. A generated frame may assist a requested physical
+Prefer approved original identity/performance references. The presenter's accepted character sheet is a
+reference in every clip, revision and variant; see [characters](character-sheet.md). A generated frame may assist a requested physical
 continuation only after inspection and when supported; it does not supply voice continuity. Do not propagate
 an incorrect generated face into later requests. Cross-clip continuity is an acceptance check, not a guarantee
 created by repeating a prompt.
@@ -25,7 +26,10 @@ For variations, state what each version changes and what remains fixed. A new op
 reuse accepted body clip IDs and files. A wardrobe or identity change can affect all clips, so identify that
 dependency before regenerating. Keep prior receipts and selected takes intact.
 
-Compare clips sequentially for face, clothing, framing, voice and room-tone consistency, but do not join them.
+Compare clips sequentially for face, clothing, framing, voice and room-tone consistency before they are
+joined or delivered.
 Report raw durations separately from estimated spoken duration because lead/tail room adds up.
-If the user needs a single uninterrupted long performance beyond the verified model limit, explain that the
-current supported output is separate clips. Do not represent separate takes as one continuous video.
+If the user needs a single uninterrupted long performance beyond the verified model limit, explain that it
+is made as separate takes. Where finishing is on, join the accepted clips there into one file, cutting at
+the complete thoughts they were split on, and describe it as joined takes; where it is off, deliver the
+ordered clips. Do not represent separate takes as one continuous performance.

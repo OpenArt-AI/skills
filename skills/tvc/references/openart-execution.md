@@ -54,7 +54,17 @@ of the same length and one more charge.
 
 ## Brand film bindings
 
-- Pass product and brand references as `element2video` references, named by role and order.
+- Pass product, brand and character references as `element2video` references, named by role and order.
+- The lead, and any other character the viewer follows, gets a character sheet under
+  [characters](character-sheet.md): `openart_generate_image` with GPT Image 2.6 Sunburst, mode `text2image`
+  from a written design or `image2image` with the user's photos in `visualReferences`, and `aspectRatio`
+  `16:9`. Pass the accepted sheet, together with the user's own photos of that person, in the
+  `visualReferences` of every video request that includes them, name them under the person in the prompt,
+  and count each sheet in the plan and the quote.
+- OpenArt has no tool that adds captions, titles or an end card, or joins clips. Where finishing is on,
+  [finishing on this machine](finishing-execution.md) does these after generation: generate the picture
+  without added text, leave added words out of the prompt, and state once that the frame carries no
+  subtitles, captions, titles or graphic overlays.
 - When the film must land on an exact packshot, use `image2video` with that image as `endFrame` and an opening
   image as `startFrame`; the film then opens on that exact picture. If no opening image exists, an inspected
   `openart_generate_image` still is a dependency to include in the plan and quote. Otherwise the packshot is a

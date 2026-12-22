@@ -22,11 +22,21 @@ references together.
 
 ## Output and boundaries
 
-For video requests, receive model-generated product videos, their complete prompts, reference/settings/task
-records and review findings. The model creates any requested cuts, labels, sound and other effects inside the video.
+For video requests, receive finished product videos, their complete prompts, reference/settings/task
+records and review findings. The model creates the requested cuts and sound inside the video.
 Normally include a fitting light music bed that supports product inspection. Preserve meaningful operation
 sounds and deliberate unscored treatments; a requirement for muted comprehension does not itself omit BGM.
-This version does not deliver an editable timeline or perform post-production repair.
+
+In an agent that runs commands on your computer, the video model makes a clean
+picture and feature callouts, dimensions and specification text are added afterwards, exactly as written.
+You see the preview with them in place, and changing a word is a new render, not a new generation. The first
+time, the agent says what it needs to set up on your computer and asks before installing anything. In chat
+hosts the on-screen words are made by the video model.
+
+A model or demonstrator who appears in the video is first created as a multi-angle character image and shown
+to you. Once you accept it, it is used in every generation, revision and variant, so they stay the same
+person. With no photo, they are designed for your product and its buyer. From your own photos, the image is
+built from them and used together with them. It is listed in the plan with its cost, and you can skip it.
 
 For sparse briefs, start from a concise product-focused treatment, approximately 10 seconds when it fits.
 Choose format from the actual placement and verified specifications; a square photo does not imply square video.

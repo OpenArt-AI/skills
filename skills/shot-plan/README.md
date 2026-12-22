@@ -1,7 +1,8 @@
 # OpenArt Shot Plan
 
-Plan and generate general video through OpenArt MCP: short films, short dramas, animation, comedy,
-mood pieces and explainers, from a one-line idea, a brief or an existing script.
+Plan and generate video through OpenArt MCP from a one-line idea, a brief or an existing script. This is
+the default video workflow: short films, short dramas, animation, comedy, mood pieces, explainers and any
+other video that no more specific OpenArt skill covers.
 
 This workflow is included in the OpenArt plugin for Claude and installs into other agents with
 `npx skills add OpenArt-AI/skills`. In ChatGPT and Codex, use the OpenArt app from the OpenAI
@@ -30,7 +31,26 @@ longer length; it is planned once as a whole, generated in segments that continu
 delivered joined where the environment has an editing tool or as ordered segments where it has none.
 Longer films are planned without a music score.
 
-Advertising is outside this skill: use the OpenArt ad skills for product, brand and promotional videos.
+Advertising has skills of its own: product, brand and promotional videos go to the OpenArt ad skills, and
+are made here when the matching ad skill is not installed.
+
+## Characters
+
+When a film has people or characters you follow, each one is first created as a multi-angle character
+image and shown to you. Once you accept it, it is used in every generation and revision, so the person
+stays the same. With no photo, the character is designed for your film. From your own photos, the image
+is built from them and used together with them. It is listed in the plan with its cost, and you can skip
+it. To change a character later, such as their clothes, ask; you see the new image before it is used.
+
+## Words on screen
+
+In an agent that runs commands on your computer, the video model makes a
+clean picture and the words are added afterwards: subtitles that follow the speech, titles, labels and an
+end card, exactly as written and in a chosen font, with the segments of a longer film joined into one
+file. You see the preview with those words in place, and changing a word is a new render, not a new
+generation. The first time, the agent tells you what it needs to set up on your computer, how large it is
+and how long it takes, and asks before installing anything; later videos skip that step. In chat hosts
+the on-screen words are made by the video model.
 
 ## Shared creation experience
 

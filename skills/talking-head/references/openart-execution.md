@@ -57,19 +57,23 @@ of the same length and one more charge.
 - A recording of the presenter speaking is the identity reference whenever the user supplies one. Check that
   the model's `elementTypes` for `element2video` include `video`, pass the recording there and name it by role
   and order: "the presenter in Video 1". Photos sent with it are image references beside it.
-- With photos alone, pass the presenter's photo as an `element2video` reference. Use `image2video` only when
-  the take must open on that exact photo.
-- A character sheet under [presenter references](presenter-references.md) is one `openart_generate_image`
-  request in `image2image`, with the user's photo as the reference and `aspectRatio` 16:9. Pick the newest GPT
-  Image model `openart_model_list` offers, in its quality-focused variant when it has one; currently that is
-  GPT Image 2.6 Sunburst. Quote it with `openart_model_cost` as its own request. After inspection, pass the
-  sheet as the `element2video` image reference in place of the weak photo.
+- With photos alone, pass the presenter's character sheet and photos as `element2video` references. Use
+  `image2video` only when the take must open on that exact photo.
+- The presenter gets a character sheet under [characters](character-sheet.md): `openart_generate_image` with
+  GPT Image 2.6 Sunburst, mode `text2image` from a written design or `image2image` with the user's photos in
+  `visualReferences`, and `aspectRatio` `16:9`. Pass the accepted sheet, together with the user's own photos
+  of that person, in the `visualReferences` of every video request that includes them, name them under the
+  person in the prompt, and count each sheet in the plan and the quote.
 - Photos and video references do not supply a voice. When the user supplies a voice recording and the model's
   `elementTypes` include `audio`, add it as an audio element (2 to 30 seconds on Seedance 2.5) and name the
   speaker: "the presenter in Video 1 speaks with the voice in Audio 1". The sound of the user's own speaking
   video can serve when it is clean and a media tool where the agent runs can save it as an audio file;
   otherwise ask for a separate voice recording. Repeat the same identity and audio references in every clip.
   Review the result; this is not guaranteed cloning.
+- OpenArt has no tool that adds captions, titles or an end card, or joins clips. Where finishing is on,
+  [finishing on this machine](finishing-execution.md) does these after generation: generate the picture
+  without added text, leave added words out of the prompt, and state once that the frame carries no
+  subtitles, captions, titles or graphic overlays.
 - Read the form's `duration` range before dividing speech; Seedance 2.5 currently allows 4 to 30 seconds per
   request. Split at complete thoughts under [segmentation and continuity](segmentation-and-continuity.md).
 - A language version of an accepted take can use `dub-video`; ask which languages and quote per language.

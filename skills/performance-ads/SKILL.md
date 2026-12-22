@@ -1,6 +1,6 @@
 ---
 name: performance-ads
-description: Create, adapt, or revise paid social feed ads through OpenArt MCP from products, briefs, references, approved copy, or existing results. Use for hooks, product demonstrations, concise offer or message ads, and controlled creative variations. Includes intake, reference analysis, claim verification, sequence design, generation, and audiovisual review. Graphics, presenters, and CTAs are chosen by the brief. No post-production pipeline is required.
+description: Create, adapt, or revise paid social feed ads through OpenArt MCP from products, briefs, references, approved copy, or existing results. Use for hooks, product demonstrations, concise offer or message ads, and controlled creative variations. Includes intake, reference analysis, claim verification, sequence design, generation, and audiovisual review. Graphics, presenters, and CTAs are chosen by the brief.
 ---
 
 # OpenArt Performance Ads
@@ -25,6 +25,20 @@ high-quality/full-quality delivery defaults directly to Seedance 2.5. Reuse clea
 approval waiver. These shared rules own the experience flow across every video and variant.
 For presenter-led promotions, also read [opening hooks](references/opening-hooks.md): establish relevance
 in the first 3–5 seconds and show the product from the first image without forcing a spoken brand pitch.
+
+Before the Script Plan fixes any on-screen text or clip count, read section 1 of
+[finishing on this machine](references/finishing-execution.md), which says whether this video uses
+finishing. When it does, read the rest of it, and [finishing craft](references/finishing-craft.md) before
+building the added layer. When finishing needs its one-time setup on this computer, ask for it in the Script
+Plan review and generate once the tools work, as section 2 of that guide describes.
+
+The presenter, and any other person the viewer follows, gets a character sheet: a generated image of them
+from several angles, made before the video and used as a reference in every generation, revision and
+variant, so they stay the same person. Before showing the Script Plan, read
+[characters](references/character-sheet.md). When the user gave no image of them, design the person for this
+product and audience and generate the sheet from text. When they gave photos, build the sheet from the
+photos and use both together. Say it in one sentence in the Script Plan review, generate the sheets after
+the user's go-ahead, and ask the preview or full-quality choice in the reply that shows them.
 
 Read the entrypoint and these shared workflow guides, then follow the relevant references linked below.
 Supporting Markdown is loaded on demand, not automatically in full. Read reference-analysis guides
@@ -56,6 +70,14 @@ piece and sound, including product recognition, evidence and payoff. Use
 
 ## Direct the ad
 
+Some requests describe a format viewers already know from their feed: a creator explaining with the result
+on screen (often a split screen), proof shown before the how-to, quick steps filmed off a screen with a
+finger pointing, a fixed brand frame, a short brand explainer with designed cards, an input-to-result loop.
+When the request names or describes one of these, or leaves the structure open on a brief that plainly suits
+one, read [ad formats](references/ad-formats.md) and build from that format's script strategy, picture and
+texture. What the user set stays as set: the structure, the script, the length, and the setting, device,
+people and layout they named. A brief that suits none of the formats is designed from its own material.
+
 Use [creative direction](references/creative-direction.md) to connect attention to one main communication goal.
 Choose action, demonstration, situation, comparison, humor, sensory detail or graphics according to the task.
 Use [sequence and prompts](references/sequence-and-prompts.md) to assign a role to each shot, word and sound.
@@ -73,9 +95,20 @@ Apply [OpenArt execution](references/openart-execution.md), read while planning.
 reference bindings and authorized generation scope. Complete video requests with generation when feasible;
 honor prompt-only and analysis requests without submitting jobs.
 
-This workflow generates the ad's scenes, cuts, audio and any graphics inside the video model's output.
-It has no Hypit, local stitching or hidden post-production stage. Do not remove essential text or audio just
-to turn a failed generation into a nominal success.
+Where finishing is on, the generation makes the ad's scenes, cuts and sound as a clean picture, and the
+words are laid over it afterwards, exactly as written: the hook line, captions for spoken lines, feature
+labels, the price and offer, a disclaimer, the CTA, and the end card with the user's logo file when they
+supply one. Copy the brief marks as required is added this way, so a price or a code is never left to
+the model's lettering. Text that physically exists in the scene, such as the packaging, stays in the
+picture. A variant that changes only added words is a new render of the same picture and needs no new
+generation. An ad with no added words and a single generation is delivered as generated.
+
+Where finishing is off, the generation makes the ad's scenes, cuts, audio and any graphics, and the ad is
+delivered as generated. In both cases, do not remove essential text or audio just to turn a failed
+generation into a nominal success.
+
+Where finishing is on, show the preview with its added layer in place, and finish the upgraded picture
+for delivery with the same page; only the picture file changes.
 
 Use [review and delivery](references/review-and-delivery.md) for product/message clarity, actual text and sound,
 creative intent and variant integrity. Deliver selected videos with prompts, task/settings/reference records

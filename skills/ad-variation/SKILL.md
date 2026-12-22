@@ -1,16 +1,16 @@
 ---
 name: ad-variation
-description: Create, remake, edit, or revise complete presenter-led ads and video variations through OpenArt MCP. Use for reference adaptations, product explainers, new openings, B-roll, captions, motion, sound and finished edits. Use OpenArt MCP for image, video, audio and other supported operations; choose supplementary tools only for operations it does not provide. Includes script review and preview/full-quality decisions without a fixed editing engine.
+description: Create, remake, edit, or revise complete presenter-led ads and video variations through OpenArt MCP. Use for reference adaptations, product explainers, new openings, B-roll, captions, motion, sound and finished edits. Use OpenArt MCP for image, video, audio and other supported operations; choose supplementary tools only for operations it does not provide. Includes script review and preview/full-quality decisions.
 ---
 
 # OpenArt Ad Variation
 
-Read [shared video experience](references/video-experience.md) first. This skill preserves the creative,
-editorial and interaction guidance for complete ad productions without binding them to an editing engine.
+Read [shared video experience](references/video-experience.md) first. This skill holds the creative,
+editorial and interaction guidance for complete ad productions.
 Use OpenArt MCP for image, video and audio generation and every other needed operation it supports.
-The agent selects supplementary tools only for operations OpenArt MCP does not provide. Read
+Where finishing is on, the edit that follows generation is made there; where it is off, the agent selects
+supplementary tools only for operations OpenArt MCP does not provide. Read
 [capability selection](guides/execution/capability-selection.md) before choosing an execution path.
-It supplies strategies and production relationships, not hardcoded tool calls or a bundled engine.
 The Seedance 2.5 preview/full-quality defaults are accessed through OpenArt MCP using its live capabilities.
 For a video commission, use actual available capabilities to finish the video after approval; do not stop
 at a strategy document unless that is what the user requested.
@@ -35,6 +35,21 @@ high-quality/full-quality delivery defaults directly to Seedance 2.5. Reuse clea
 approval waiver. These shared rules own the experience flow across every video and variant.
 For presenter-led promotions, also read [opening hooks](references/opening-hooks.md): establish relevance
 in the first 3–5 seconds and show the product from the first image without forcing a spoken brand pitch.
+
+Before the Script Plan fixes any on-screen text or clip count, read section 1 of
+[finishing on this machine](references/finishing-execution.md), which says whether this video uses
+finishing. When it does, read the rest of it, and [finishing craft](references/finishing-craft.md) before
+building the added layer. When finishing needs its one-time setup on this computer, ask for it in the Script
+Plan review and generate once the tools work, as section 2 of that guide describes.
+
+A presenter or other person the viewer follows in newly generated material gets a character sheet: a
+generated image of them from several angles, made before the video and used as a reference in every
+generation, revision and variant, so they stay the same person. Before showing the Script Plan, read
+[characters](references/character-sheet.md). When the user gave no image of them, design the person for this
+product and audience and generate the sheet from text. When they gave photos, build the sheet from the
+photos and use both together. When the source ad's own footage shows them, that footage is the reference.
+Say it in one sentence in the Script Plan review, generate the sheets after the user's go-ahead, and ask the
+preview or full-quality choice in the reply that shows them.
 
 Read the entrypoint and these shared workflow guides, then follow the relevant references linked below.
 Supporting Markdown is loaded on demand, not automatically in full. Read reference-analysis guides
@@ -88,16 +103,24 @@ Assign music to either the retained/generated audio or the final mix so it is ne
 
 ## Make the material and composition
 
-Resolve OpenArt MCP capabilities for the approved commission first. Use supplementary media analysis,
-editing or rendering tools only for operations it does not provide. Use
+Resolve OpenArt MCP capabilities for the approved commission first. Use
 [capability selection](guides/execution/capability-selection.md) to distinguish what needs
 new media from what can be retained or edited. Do not delegate creative planning to an execution tool.
 Honor a request to disable automatic prompt rewriting when supported; report missing control honestly.
 
+Where finishing is on, generate clean pictures and make the edit in finishing: cuts and joins of accepted
+ranges, supporting pictures over continuing speech, captions timed to the accepted speech, titles and
+graphics, a supplied music track under the mix, and the render. The craft pages above decide what the
+edit should be; a choice made there or taken from the user's reference comes before the starting numbers
+in [finishing craft](references/finishing-craft.md). Show previews with the edit in place. A change to
+added words, timing or a cut is a new render and needs no new generation.
+
+Where finishing is off, use supplementary media analysis, editing or rendering tools only for operations
+OpenArt MCP does not provide.
+
 Prepare only dependencies needed for this production. Installing a knowledge skill does not install an
 engine, connect an account or supply credits. Use the OpenArt tools that
-[OpenArt execution](references/openart-execution.md) maps for supported operations, reading their live forms;
-no supplementary editor commands or runtimes are prescribed here.
+[OpenArt execution](references/openart-execution.md) maps for supported operations, reading their live forms.
 
 For generated or supplied files, use [material handoff](guides/composition/material-handoff.md). Choose the simplest sufficient method for the approved edit; changing a hook, correcting captions or joining shots does not require building a production framework.
 

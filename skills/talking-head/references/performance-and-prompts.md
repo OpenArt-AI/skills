@@ -24,8 +24,10 @@ Build each complete prompt around:
 3. Performance intention, reactions and meaningful gestures tied to selected phrases.
 4. Exact dialogue in the commissioned language, separated from instructions and pronunciation guidance.
 5. Supported duration, natural pace, brief lead/tail room, and complete sentence endings.
-6. Continuous-presenter boundaries: no B-roll or cutaways. Specify exact planned native captions/labels
-   from the Script Plan, or no added text for a clean take. Do not add unsolicited title cards or graphic logos.
+6. Continuous-presenter boundaries: no B-roll or cutaways. Where finishing is on, planned captions and
+   labels stay out of the prompt and are added afterwards; name the calm area of the frame they need.
+   Where it is off, specify the exact planned captions/labels from the Script Plan. A clean take has no
+   added text. Do not add unsolicited title cards or graphic logos.
 7. Native audio direction: speech and useful room/product sounds, plus fitting light background music or an
    intentional unscored choice, its balance with the voice and its ending. See [music and sound](music-and-sound.md).
 
@@ -38,8 +40,8 @@ Use supported attachment notation returned by the tool, not invented tokens. A p
 without an uploaded reference does not condition the model on that video. Avoid accidentally literalizing
 editorial language such as "show the app" into a floating screen or a prop in the room.
 
-Use a speaking recording or an accurate portrait directly when it suffices; rebuild a weak photo as a
-character sheet under [presenter references](presenter-references.md). If a new starting still is necessary,
+Use a speaking recording directly when one is supplied; from photos, use them together with the character
+sheet built under [presenter references](presenter-references.md). If a new starting still is necessary,
 generate it through OpenArt MCP with an appropriate live image model and inspect identity, wardrobe,
 hands, setting, crop, visible eyes and mouth before using it. Do not generate storyboards or supporting imagery
 by default. Seedance remains the video generation route.

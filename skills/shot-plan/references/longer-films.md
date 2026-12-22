@@ -15,10 +15,11 @@ segments, and the preview total and full-quality total.
 
 ## Build the reference set
 
-A person or place that recurs needs one fixed picture to return to. Use the user's images where they gave
-them. Where they did not, generate a character image and a place image, inspect them, and include them in
-the plan and the quote. Keep one written description of each person and place and repeat it word for word
-in every prompt that includes them.
+A person or place that recurs needs one fixed picture to return to. Each person gets a character sheet
+under [characters](character-sheet.md), built from the user's images where they gave them and used together
+with those images. For a place, use the user's image, or generate one where they gave none. Inspect what
+you generate and include it in the plan and the quote. Keep one written description of each person and
+place and repeat it word for word in every prompt that includes them.
 
 ## Carry each segment into the next with frames
 
@@ -89,10 +90,11 @@ by repeating the same description of it, word for word, in every segment where t
 
 ## Assembly
 
-OpenArt does not join segments. Where this environment has an editing tool, bring the segments to one frame
-rate and resolution, join them in order with straight cuts, and check every join. Where it has none, deliver
-the segments numbered in order with a cut list. Tell the user which of the two they will receive before
-quoting.
+OpenArt does not join segments. Where finishing is on, join them there
+([finishing on this machine](finishing-execution.md)), and a music file the user supplies can run under the
+whole film. Where this environment has another editing tool, bring the segments to one frame rate and
+resolution, join them in order with straight cuts, and check every join. Where it has none, deliver the
+segments numbered in order with a cut list. Tell the user which they will receive before quoting.
 
 ## Review the joins
 

@@ -1,6 +1,6 @@
 ---
 name: tvc
-description: Create, adapt, or revise brand commercials with OpenArt MCP, from product images, briefs, reference films, scripts, or existing results. Use for TVC-style brand films, product launches, sensory or narrative commercials, and brand-video variations. Includes intake, full reference analysis, product evidence, creative direction, model generation, and audiovisual review. Delivers model-generated ads without a post-production pipeline; supports prompt-only requests.
+description: Create, adapt, or revise brand commercials with OpenArt MCP, from product images, briefs, reference films, scripts, or existing results. Use for TVC-style brand films, product launches, sensory or narrative commercials, and brand-video variations. Includes intake, full reference analysis, product evidence, creative direction, model generation, and audiovisual review; supports prompt-only requests.
 ---
 
 # OpenArt TVC
@@ -25,6 +25,20 @@ high-quality/full-quality delivery defaults directly to Seedance 2.5. Reuse clea
 approval waiver. These shared rules own the experience flow across every video and variant.
 For presenter-led promotions, also read [opening hooks](references/opening-hooks.md): establish relevance
 in the first 3–5 seconds and show the product from the first image without forcing a spoken brand pitch.
+
+Before the Script Plan fixes any on-screen text or clip count, read section 1 of
+[finishing on this machine](references/finishing-execution.md), which says whether this video uses
+finishing. When it does, read the rest of it, and [finishing craft](references/finishing-craft.md) before
+building the added layer. When finishing needs its one-time setup on this computer, ask for it in the Script
+Plan review and generate once the tools work, as section 2 of that guide describes.
+
+The lead, and any other character the viewer follows, gets a character sheet: a generated image of them from
+several angles, made before the video and used as a reference in every generation, revision and variant, so
+they stay the same person. Before showing the Script Plan, read [characters](references/character-sheet.md).
+When the user gave no image of them, design the character for this brand and film and generate the sheet
+from text. When they gave photos, build the sheet from the photos and use both together. Say it in one
+sentence in the Script Plan review, generate the sheets after the user's go-ahead, and ask the preview or
+full-quality choice in the reply that shows them.
 
 Read the entrypoint and these shared workflow guides, then follow the relevant references linked below.
 Supporting Markdown is loaded on demand, not automatically in full. Read reference-analysis guides
@@ -73,10 +87,13 @@ Apply [OpenArt execution](references/openart-execution.md), read while planning.
 bind actual references, submit within authorized scope and preserve receipts. A request for a video calls for
 execution when feasible; a prompt-only or analysis request stops at that requested deliverable.
 
-The intended output is a complete model-generated commercial when supported. Internal cuts, graphics,
-music and multiple scenes may be directed in the model prompt. Hypit, local stitching and an external
-post-production fallback are not part of this workflow. Resolve a fixed-duration or fidelity mismatch before
-presenting an alternative as equivalent.
+The intended output is a complete commercial. Internal cuts, music and multiple scenes may be directed in
+the model prompt. Where finishing is on, supers, the tagline, legal lines and the end card with the user's
+logo file are laid over the clean picture afterwards, exactly as written, and accepted segments are joined
+there. Show the preview with that layer in place, and finish the upgraded picture for delivery with the
+same page; only the picture file changes. A film with no added words and a single generation is delivered
+as generated. Where finishing is off, graphics are directed in the model prompt as well. Resolve a
+fixed-duration or fidelity mismatch before presenting an alternative as equivalent.
 
 Use [review and delivery](references/review-and-delivery.md) to check the whole output against the brief,
 product truth and creative intent. Correct the affected request within scope, preserving accepted assets.

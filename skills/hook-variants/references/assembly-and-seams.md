@@ -1,8 +1,11 @@
 # Assemble complete hook variants
 
-Follow [OpenArt execution](openart-execution.md) first: use OpenArt MCP for supported operations and choose
-a supplementary media editor, such as FFmpeg, only for assembly operations it does not provide. Keep editing
-reversible and project-local. This guide defines media relationships, not a fixed command line or a new engine.
+Follow [OpenArt execution](openart-execution.md) first. Where finishing is on, assemble every version
+there, as [finishing on this machine](finishing-execution.md) describes: one page per version, with the
+opening and the accepted body as two clips back to back on one track. Where it is off, use OpenArt MCP for
+supported operations and choose a supplementary media editor, such as FFmpeg, only for assembly operations
+it does not provide. Keep editing reversible and project-local. This guide defines the media relationships
+either way.
 
 ## Retain the accepted body
 
@@ -38,9 +41,14 @@ Fix the hook or request a scoped revision if the body needs alteration. If gener
 speech, do not mute all audio and call it fixed. Obtain a compliant take within authorized retries or
 report the unresolved no-music requirement.
 
-Retained burned-in body captions remain in its image. Hook captions follow actual accepted speech and
-the agreed style. Avoid old opening captions, duplicate subtitles and text straddling the replacement
-boundary. For separate subtitles, preserve body timing and update only the opening and approved dependencies.
+Where finishing is on, the body's captions and on-screen words are one added layer, built once from the
+accepted body and reused unchanged in every version. Each opening's words follow its own accepted speech,
+and no caption group crosses the replacement boundary.
+
+Where finishing is off, retained burned-in body captions remain in its image. Hook captions follow actual
+accepted speech and the agreed style. Avoid old opening captions, duplicate subtitles and text straddling
+the replacement boundary. For separate subtitles, preserve body timing and update only the opening and
+approved dependencies.
 
 ## Review and deliver
 

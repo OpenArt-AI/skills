@@ -6,10 +6,10 @@ do not demand a product URL, offer or purchase CTA. Apply the relevant evidence 
 ## Import and classify the existing assets
 
 Read the brief, inspect actual images and reuse accessible brand kits, asset-library items and uploads.
-Inventory logos, fonts, colors, product/SKU photos, cast, prior ads, recordings and any supplied AE templates.
-Record each asset's role, version and usage constraints. A template is a supplied design or production asset,
-not permission to add an unsupported AE/compositing workflow. Keep the skill's actual delivery boundary.
-Product, identity, style, performance and exact footage-to-retain are different roles, even in one file.
+Inventory logos, fonts, colors, product/SKU photos, cast, prior ads, recordings and any supplied design
+templates. Record each asset's role, version and usage constraints. A template is a supplied design or
+production asset; keep the skill's actual delivery boundary. Product, identity, style, performance and exact
+footage-to-retain are different roles, even in one file.
 
 ## Establish enough understanding to write a useful ad
 
@@ -57,8 +57,7 @@ verified public-site fact. When enough information is available, proceed without
 ## Learn relationships from an uploaded video
 
 For reference-video links on YouTube, Instagram, X or similar services, request the video file through the
-host's supported attachment flow. This release does not download social-video links, install downloaders
-or maintain a link-resolution API. A page title, thumbnail or transcript alone is not full video analysis.
+host's supported attachment flow. A page title, thumbnail or transcript alone is not full video analysis.
 Analyze the uploaded file using the skill's reference guide; mark missing audio or visual access honestly.
 The [shared video experience](video-experience.md) governs missing-reference handling.
 

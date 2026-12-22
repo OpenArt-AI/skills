@@ -39,8 +39,9 @@ B-roll, graphical additions or any other change to the continuous-presenter boun
 Put a concise music decision into the treatment and each full generation prompt: presence or deliberate absence,
 emotional character, pulse/texture, balance with voice and meaningful sounds, and ending behavior. Keep it separate
 from exact dialogue. Check the live model's native audio support and supported controls; do not invent a BGM
-toggle or disable all audio to suppress unwanted music. Music must be generated inside the original clip.
-This skill does not add an external track, remix or assemble footage in post-production.
+toggle or disable all audio to suppress unwanted music. Music is generated inside the original clip.
+Where finishing is on, a music file the user supplies can also be laid under the finished video, as
+[finishing craft](finishing-craft.md) describes.
 
 For separate takes, carry the same musical character when appropriate, but do not promise identical tracks,
 seamless music across clips or isolated stems. If a later edit requires dry dialogue, follow that output request

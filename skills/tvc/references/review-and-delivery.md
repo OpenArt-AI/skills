@@ -30,6 +30,14 @@ settings/task receipt and concise review record. Label alternatives and rejected
 Do not promise an editable timeline, exact deterministic rebuild, broadcast certification or measured audience
 performance. Prompt-only delivery is complete only when that was the user's request.
 
+Where finishing is on, review in two passes. First the generated picture, before anything is added: it is
+free of subtitles and stray lettering, and a take with burned-in text is generated again. Then the added
+layer, as [finishing on this machine](finishing-execution.md) describes: settle every added word, its timing
+and its place on the contact sheet before rendering, and after rendering confirm the file's duration, size
+and sound and look at one frame from its last second. A wrong or missing added word is corrected by a new
+render of the same picture. Deliver the rendered file first; the clean generations stay available alongside
+it.
+
 An unresolved product, typography, sound or preservation requirement remains visible in the handoff.
 Unassembled clips must be labeled as clips, not the requested complete commercial.
 

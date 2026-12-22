@@ -44,8 +44,8 @@ or fear of generation errors does not justify them.
 Resolve factual or feasibility uncertainty with evidence, a focused question or an appropriate
 positive action plan. Do not expand an unknown mechanism into a motion ban for the whole film.
 Describe what should happen, then remove unnecessary negative direction. Format boundaries still
-apply: describe a continuous presenter take positively for PGC, without freezing the person,
-product, gaze or emotion. No external editing does not prohibit model-native cuts.
+apply: where the format is one continuous presenter take, describe that take positively, without
+freezing the person, product, gaze or emotion. No external editing does not prohibit model-native cuts.
 
 Check what the viewer learns and why each beat is worth watching. If prohibitions or holds erase
 progression, revise before submission. Follow explicitly requested static frames, no-cut takes or

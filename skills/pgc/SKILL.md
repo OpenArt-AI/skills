@@ -1,6 +1,6 @@
 ---
 name: pgc
-description: Generate professional presenter-led PGC footage with Seedance through OpenArt MCP. Use for camera-facing product reviews, expert explainers, educational presentations and scripted spokesperson takes with deliberate lighting and stable camera framing. Includes intake, full reference analysis, script, performance, multi-clip continuity and audiovisual QA. Deliver individual takes with native speech, without B-roll or post-production. Casual phone-native lifestyle sharing belongs to UGC.
+description: Generate professional presenter-led PGC footage with Seedance through OpenArt MCP. Use for camera-facing product reviews, expert explainers, educational presentations and scripted spokesperson takes with deliberate lighting and stable camera framing. Includes intake, full reference analysis, script, performance, multi-clip continuity and audiovisual QA. Continuous presenter takes with native speech; no B-roll. Casual phone-native lifestyle sharing belongs to UGC.
 ---
 
 # OpenArt PGC
@@ -26,6 +26,21 @@ approval waiver. These shared rules own the experience flow across every video a
 For presenter-led promotions, also read [opening hooks](references/opening-hooks.md): establish relevance
 in the first 3–5 seconds and show the product from the first image without forcing a spoken brand pitch.
 
+Before the Script Plan fixes any on-screen text or clip count, read section 1 of
+[finishing on this machine](references/finishing-execution.md), which says whether this video uses
+finishing. When it does, read the rest of it, and [finishing craft](references/finishing-craft.md) before
+building the added layer. When finishing needs its one-time setup on this computer, ask for it in the Script
+Plan review and generate once the tools work, as section 2 of that guide describes.
+
+The presenter gets a character sheet: a generated image of them from several angles, made before the video
+and used as a reference in every generation, revision and variant, so they stay the same person. Before
+showing the Script Plan, read [characters](references/character-sheet.md). When the user gave no image of
+the presenter, design the presenter for this message and audience and generate the sheet from text. When
+they gave photos, build the sheet from the photos and use both together. A recording the user supplied of
+the presenter is the reference in place of a sheet. Say it in one sentence in the Script Plan review,
+generate the sheets after the user's go-ahead, and ask the preview or full-quality choice in the reply that
+shows them.
+
 Read the entrypoint and these shared workflow guides, then follow the relevant references linked below.
 Supporting Markdown is loaded on demand, not automatically in full. Read reference-analysis guides
 for uploaded reference videos, product research for product URLs, direction before authoring, OpenArt
@@ -38,13 +53,19 @@ can all fit. The speaker can be warm and conversational; professional does not m
 Use this route for reviews, explainers, tutorials and spokesperson presentations within the footage boundary.
 Casual selfie-style daily sharing is a different creative mode, not a lower-quality version of PGC.
 
-Make clean presenter footage ready for the user's later editing. Deliver one or more independent Seedance
-clips with their generated speech, appropriate native background music and generation records. Music is
-normally light and subordinate to the explanation; omit it for unscored formats or explicit clean-dialogue requests.
-Do not concatenate, trim, composite, caption, add music in post, dub through an external pipeline, or create a
-final advertising edit. OpenArt Dub Video can make a language version of an accepted take; see
-[OpenArt execution](references/openart-execution.md).
-This workflow does not require Hypit CLI or its project formats.
+Each generation is clean presenter footage: one continuous take with its generated speech and appropriate
+native background music. Music is normally light and subordinate to the explanation; omit it for unscored
+formats or explicit clean-dialogue requests. OpenArt Dub Video can make a language version of an accepted
+take; see [OpenArt execution](references/openart-execution.md).
+
+Where finishing is on, deliver one finished video: the accepted takes joined in script order, with
+captions that follow the speech and any on-screen words the brief asks for, such as a name line, a price
+or an end card, added after generation exactly as written. A single take with no added words is delivered
+as generated, and a user who asks for clean footage gets the takes as they are.
+
+Where finishing is off, deliver the takes as independent Seedance clips in script order with their
+generation records, ready for the user's later editing. Do not concatenate, trim, composite, caption, add
+music in post or dub through an external pipeline.
 For installation and input/output expectations, see [README](README.md).
 
 Match the user's conversation language and requested spoken language. A prompt's direction language does not
@@ -67,13 +88,21 @@ Transfer the requested delivery, framing and rhetorical structure into presenter
 does not automatically supply the target person's identity, voice or product claims.
 
 If the user needs an exact edit of source footage or a finished ad with supporting visuals, explain that this
-footage workflow covers the generation stage only. Do not silently promise that a new take preserves source pixels,
-timing or audio, or expand the delivery into post-production.
+workflow makes new presenter takes: it does not edit source footage or add supporting shots. Do not silently
+promise that a new take preserves source pixels, timing or audio.
 
 Before developing or improving copy, read [recommendation writing](references/recommendation-writing.md) and
 [latte reference script](references/recommendation-examples.md). Build specific reasons and meaningful same-shot
 product use before adding performance directions. Professional presentation still needs human warmth,
 audience relevance and naturally integrated commercial information.
+
+A promotion meant to run as a paid social ad can borrow the spoken order of a proven format: a creator
+explainer, proof before the how-to, quick steps, a short brand explainer. When the request names or
+describes one, or leaves the structure open on a brief that plainly suits one, read
+[ad formats](references/ad-formats.md) and build from that format's script strategy, its opening and close,
+and what a single take can carry, fitting the number of points to what the presenter can say unhurried in
+the time. The user's own script, order and length stay as set, and every clip stays a continuous presenter
+shot.
 
 ## Direct and divide the performance
 
@@ -86,7 +115,8 @@ unscored exception, and retain that decision in each prompt and listening review
 Read [segmentation and continuity](references/segmentation-and-continuity.md) when speech needs multiple requests
 or when making variants. Keep a short performance in one take if supported; split longer speech at complete
 thoughts within the live model limits. Every clip remains a continuous presenter shot. Preserve full script coverage
-without forcing rapid speech or silently dropping words. Deliver ordered raw clips; there is no assembly step.
+without forcing rapid speech or silently dropping words. Where finishing is on, the accepted clips are joined
+in order into one file; where it is off, deliver them as ordered clips.
 
 ## Generate through OpenArt MCP
 
@@ -99,7 +129,11 @@ and request receipts immediately. Honor authorized scope, reuse accepted takes, 
 submitting replacements. When the selected capability cannot produce the requested speech or reference fidelity,
 report that gap; do not silently switch to another model family, a silent video, or an external dubbing pipeline.
 
-## Review and hand off footage
+Where finishing is on, show the preview with its captions in place, so the user judges the video they will
+receive. A change to added wording, timing or style is a new render and needs no new generation. Finish the
+upgraded takes for delivery with the same page; only the picture files change.
+
+## Review and deliver
 
 Use [review and delivery](references/review-and-delivery.md) for each clip and for consistency across the set.
 Check complete speech, pronunciation, lip sync, identity, wardrobe, gaze, hands, framing, audio, and unwanted
@@ -108,6 +142,9 @@ cuts or graphics. A first frame, contact sheet, transcript, or successful job al
 Regenerate only a failed passage within the authorized scope. Do not hide defects with B-roll, trim away incorrect
 speech, or splice audio as a repair. Preserve successful takes and record unresolved issues precisely.
 
-Deliver original generated clip files or accessible output links, their order and script mapping, prompts,
-generation receipts, and per-clip QA status. If playback was unavailable, mark affected checks as unverified.
-A multi-clip delivery is raw footage, not a continuous finished video.
+Where finishing is on, deliver the finished file first, reviewed as rendered: every join with sound and
+every caption against the approved speech. The original clips stay available alongside it. Where it is off,
+deliver the original generated clip files or accessible output links. Either way include their order and
+script mapping, prompts, generation receipts, and per-clip QA status. If playback was unavailable, mark
+affected checks as unverified. Separate clips are raw footage, not a continuous finished video, and a
+joined file is takes cut together, not one uninterrupted performance.

@@ -21,11 +21,21 @@ depends on playback available in the host. See [SKILL.md](SKILL.md).
 
 ## What you receive
 
-For video requests: a model-generated commercial, its authored prompt, reference/settings and task records,
+For video requests: a finished commercial, its authored prompt, reference/settings and task records,
 and review findings. Normally include a brand-appropriate score with intentional progression and resolution;
-honor deliberate unscored treatments. Music, graphics, cuts and speech are generated inside the video when
+honor deliberate unscored treatments. Music, cuts and speech are generated inside the video when
 part of the treatment and supported by the selected model.
-An editable composition project and local post-production are outside this version.
+
+In an agent that runs commands on your computer, the video model makes a clean
+picture and supers, the tagline, legal lines and the end card with your logo file are added afterwards, exactly as written, with the segments of a longer film joined into one file.
+You see the preview with them in place, and changing a word is a new render, not a new generation. The first
+time, the agent says what it needs to set up on your computer and asks before installing anything. In chat
+hosts the on-screen words are made by the video model.
+
+Each lead character is first created as a multi-angle character image and shown to you. Once you accept it,
+it is used in every generation, revision and variant, so they stay the same person. With no photo, the
+character is designed for your brand and film. From your own photos, the image is built from them and used
+together with them. It is listed in the plan with its cost, and you can skip it.
 
 Recommend duration from the script and meaningful action. Show an authored script and generation counts;
 use the shared preview/full-quality selection and generation approval. Runtime capability checks govern

@@ -95,6 +95,7 @@ accept that rewrite. Keep genuine verbatim/timing locks and the approved body in
 
 Assembly and sound review also apply to Draft previews. For HD delivery, upgrade only selected eligible
 generated assets through their actual available offer and authorization, then reassemble and review.
+Where finishing is on, reassembly is a new render of each version's page with the upgraded files.
 The composite is not itself a model-native upgrade resource. If upgrading is unavailable or needs a new
 generation, explain that difference before spending again. Reuse one accepted full-quality body across
 selected final versions; do not upsample Draft and call it an HD upgrade.

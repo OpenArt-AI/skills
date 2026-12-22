@@ -72,7 +72,6 @@ and useful framework; do not replace them with an unrelated house concept just t
 | TVC | A specific brand idea expressed through imagery, product behavior, material, sound and progression. Turn a shot list into a coherent visual experience; do not automatically add narration or convert it to UGC. |
 | Performance Ads | A product-connected hook, one clear reason to care, evidence that pays off the hook and an appropriate action. Preserve the controlled variable and agreed constants when developing test variants. |
 | Product Listing Video | A coherent answer to buying questions through exact product details, operations, scale and concise annotations. Develop a useful demonstration rather than converting every specification into an animated slogan. |
-| Hypit production | A stronger message and relationship between presenter, supporting footage, captions and sound. Preserve retained source performances and exact-edit constraints; adapt only the commissioned creative scope. |
 
 Develop life relevance from confirmed facts, observed operations or explicitly authored situations.
 Do not invent purchases, weeks of use, results, testimonials, credentials or unsupported sensory claims
@@ -120,4 +119,4 @@ of paid generation or invention of claims.
 Before presentation, review writing independently of performance adjectives: can the viewer understand
 why the detail matters, does each beat advance the thought, does the opening get a real payoff, and are
 all required messages still present? Faithful facts plus deliberate genre-specific writing is the goal.
-Changing every line is not a success criterion, and documentation changes do not prove better A/B results.
+Changing every line is not a success criterion.

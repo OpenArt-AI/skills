@@ -15,6 +15,8 @@ assembly plan before approval; separate clips alone are not the finished deliver
 
 For continuity, record product/SKU, label orientation, object count, physical state, actor identity, wardrobe,
 location, lighting, color treatment, camera relationships, graphics style and audio character as relevant.
+Each person's accepted character sheet is a reference in every related take, revision and variant; see
+[characters](character-sheet.md).
 An object picked up must not duplicate; a closed product must not become open without an intended action.
 Inspect generated anchors before reusing them. A boundary image can guide visual continuation but cannot
 guarantee voice, music or physical continuity.

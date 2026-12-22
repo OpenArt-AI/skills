@@ -16,7 +16,8 @@ For a callout, write the actual label in the shot's time range:
 - Any associated sound cue.
 
 A separate graphics list may aid review but cannot substitute for specifying the behavior in the relevant shot.
-Do not end with "add labels later" or introduce an unimplemented typography/tracking workflow.
+Where finishing is on, labels stay out of the prompt and are added afterwards from that specification; the
+shot still names the calm area and the hold each label needs.
 
 Assemble a complete prompt with duration/aspect ratio, actual reference bindings, product and evidence locks,
 presentation approach, timed sequence, exact words, graphic behavior when used, sound, ending and useful

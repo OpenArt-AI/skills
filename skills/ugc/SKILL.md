@@ -1,6 +1,6 @@
 ---
 name: ugc
-description: Create, adapt or revise phone-native UGC ads through OpenArt MCP. Use for relatable peer recommendations, product discovery, first-look demonstrations and lived-in usage scenes. Turn basic product briefs into conversational scripts with specific everyday reasons to care, meaningful product use and naturally integrated offers. Includes product research, detailed script/reference analysis, performance direction, generation approval and audiovisual review. Professional presenter reviews belong to PGC; UGC styling does not establish a real customer testimonial. No local post-production is required.
+description: Create, adapt or revise phone-native UGC ads through OpenArt MCP. Use for relatable peer recommendations, product discovery, first-look demonstrations and lived-in usage scenes. Turn basic product briefs into conversational scripts with specific everyday reasons to care, meaningful product use and naturally integrated offers. Includes product research, detailed script/reference analysis, performance direction, generation approval and audiovisual review. Professional presenter reviews belong to PGC; UGC styling does not establish a real customer testimonial.
 ---
 
 # OpenArt UGC
@@ -25,6 +25,20 @@ high-quality/full-quality delivery defaults directly to Seedance 2.5. Reuse clea
 approval waiver. These shared rules own the experience flow across every video and variant.
 For presenter-led promotions, also read [opening hooks](references/opening-hooks.md): establish relevance
 in the first 3–5 seconds and show the product from the first image without forcing a spoken brand pitch.
+
+Before the Script Plan fixes any on-screen text or clip count, read section 1 of
+[finishing on this machine](references/finishing-execution.md), which says whether this video uses
+finishing. When it does, read the rest of it, and [finishing craft](references/finishing-craft.md) before
+building the added layer. When finishing needs its one-time setup on this computer, ask for it in the Script
+Plan review and generate once the tools work, as section 2 of that guide describes.
+
+The creator, and any other person the viewer follows, gets a character sheet: a generated image of them
+from several angles, made before the video and used as a reference in every generation, revision and
+variant, so they stay the same person. Before showing the Script Plan, read
+[characters](references/character-sheet.md). When the user gave no image of the creator, design the creator
+for this product and audience and generate the sheet from text. When they gave photos, build the sheet from
+the photos and use both together. Say it in one sentence in the Script Plan review, generate the sheets
+after the user's go-ahead, and ask the preview or full-quality choice in the reply that shows them.
 
 Read the entrypoint and these shared workflow guides, then follow the relevant references linked below.
 Supporting Markdown is loaded on demand, not automatically in full. Read reference-analysis guides
@@ -64,6 +78,11 @@ Before developing or improving copy, read [recommendation writing](references/re
 [latte reference script](references/recommendation-examples.md). Establish why this person would share the product
 with this listener, connect supported details to everyday consequences, and let the demonstration help explain.
 Read [ad structure and pacing](references/ad-structure-and-pacing.md) to organize that reasoning and fit duration.
+Some requests describe a creator format viewers already know from their feed: the creator explaining with the
+result on screen, proof shown before the how-to, quick steps filmed off a screen or over working hands. When
+the request names or describes one of these, or leaves the structure open on a brief that plainly suits one,
+read [ad formats](references/ad-formats.md) and build from that format's script strategy, picture and
+texture, written in this skill's conversational voice. What the user set stays as set.
 Establish relevance early; do not default to a claim/offer/CTA recital. Integrate commercial requirements into
 the conversation. Explicit verbatim instructions, approved unchanged scripts and non-ad/raw-take scope take priority.
 Use [sequence and prompts](references/sequence-and-prompts.md) for exact dialogue, actions, shots and sound.
@@ -73,7 +92,8 @@ Fit duration to meaningful speech and action rather than stretching the performa
 
 Use [continuity and variants](references/continuity-and-variants.md) for identity, voice, product state and
 changes across requests. Distinguish designed shots, generation requests and final deliverables.
-One complete model-generated video is preferred when feasible. Separate clips are a different output contract.
+One complete video from a single generation is preferred when feasible. Separate clips are a different
+output contract.
 
 ## Generate, review and deliver
 
@@ -81,8 +101,12 @@ Apply [OpenArt execution](references/openart-execution.md), read while planning.
 schemas, bind real reference assets, save receipts, recover outstanding jobs and stay within authorized scope.
 Use the shared Draft/full-quality selection; honor an explicitly specified model. A prompt-only request ends with prompts, not media jobs.
 
-The model generates any requested shot changes, speech, ambience, music or captions inside its output.
-No Hypit, local stitching, external dubbing or promised later graphics repair is part of this skill.
+Where finishing is on, the model generates the shots, speech, ambience and music as a clean picture, and
+captions, labels, the offer and the CTA are laid over it afterwards, exactly as written, in a style that
+still reads as a creator's own post. Show the preview with that layer in place, and finish the upgraded
+picture for delivery with the same page; only the picture file changes. A take with no added words is
+delivered as generated. Where finishing is off, the model generates any requested shot changes, speech,
+ambience, music or captions inside its output. External dubbing belongs to other workflows.
 Carry the chosen music treatment into the generation prompt and listening review. Captions follow the brief;
 do not remove required speech or planned music after a generation error without resolving the mismatch.
 

@@ -59,15 +59,29 @@ of the same length and one more charge.
 
 ## Hook variant bindings
 
-- Pass product and presenter references as `element2video` references, named by role and order. Give every
+- Pass product and presenter references, each character sheet included, as `element2video` references, named
+  by role and order. Give every
   hook the base ad's accepted references in the same order.
+- The presenter, and any other person the viewer follows, gets a character sheet under
+  [characters](character-sheet.md): `openart_generate_image` with GPT Image 2.6 Sunburst, mode `text2image`
+  from a written design or `image2image` with the user's photos in `visualReferences`, and `aspectRatio`
+  `16:9`. Pass the accepted sheet, together with the user's own photos of that person, in the
+  `visualReferences` of every video request that includes them, name them under the person in the prompt,
+  and count each sheet in the plan and the quote.
 - OpenArt makes sound only inside a generated video. Keep `generateAudio` on when the ad speaks and state in
   the base and every hook prompt that there is no background music; turning audio off also removes the speech.
 - Read the form's `duration` range before fixing the hook window; Seedance 2.5 currently allows 4 to 30 seconds
   per request. A shorter opening comes from a longer take with natural handles, trimmed in assembly.
-- No OpenArt tool trims a video or joins two videos. Cut each hook and join it to the accepted body with a media
-  editor where the agent runs, such as FFmpeg, under [assembly and seams](assembly-and-seams.md). When none is
-  available, say so before quoting hooks: the set would arrive as separate openings, not finished ads.
+- No OpenArt tool trims a video, joins two videos or adds captions and titles. Where finishing is on,
+  [finishing on this machine](finishing-execution.md) does these after generation: generate the base and
+  every hook without added text, leave added words out of the prompts, and state once in each that the
+  frame carries no subtitles, captions, titles or graphic overlays. Where it is off, cut each hook and join
+  it to the accepted body with a media editor where the agent runs, such as FFmpeg, under
+  [assembly and seams](assembly-and-seams.md). When none is available, say so before quoting hooks: the
+  set would arrive as separate openings, not finished ads.
 - Extra ratios come after assembly. Bring each finished version into OpenArt through the upload route above
   and resize it whole, so one pass fills the entire video; resizing a hook and the body separately puts
   different surroundings on each side of the cut. Quote one resize per finished version and ratio.
+  Where finishing is on, render each version joined but without its words, resize that file whole, then
+  add the words on a page laid out for each ratio.
+  Upload each rendered file yourself from its path on this machine; the user does not need to attach it.

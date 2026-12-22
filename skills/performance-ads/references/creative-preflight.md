@@ -44,8 +44,8 @@ or fear of generation errors does not justify them.
 Resolve factual or feasibility uncertainty with evidence, a focused question or an appropriate
 positive action plan. Do not expand an unknown mechanism into a motion ban for the whole film.
 Describe what should happen, then remove unnecessary negative direction. Format boundaries still
-apply: describe a continuous presenter take positively for PGC, without freezing the person,
-product, gaze or emotion. No external editing does not prohibit model-native cuts.
+apply: where the format is one continuous presenter take, describe that take positively, without
+freezing the person, product, gaze or emotion. No external editing does not prohibit model-native cuts.
 
 Check what the viewer learns and why each beat is worth watching. If prohibitions or holds erase
 progression, revise before submission. Follow explicitly requested static frames, no-cut takes or
@@ -67,9 +67,10 @@ If the complete hook is the variable, its picture, action, framing and delivery 
 concept. Do not call that a wording-only test or silently reduce it to a locked product still plus new speech.
 
 Fixed body means preserving the accepted body asset through a supported source-edit route or an explicitly
-authorized downstream assembly. It does not mean freezing the newly generated hook. This skill does not gain
-a local editing stage: if exact source reuse is unavailable here, deliver the requested hook assets with that
-boundary, or explain the capability gap before promising a finished exact-body variant.
+authorized downstream assembly. It does not mean freezing the newly generated hook. Where finishing is on,
+the accepted body is joined to each new hook there, unchanged. Where it is off and exact source reuse is
+unavailable, deliver the requested hook assets with that boundary, or explain the capability gap before
+promising a finished exact-body variant.
 
 Image-only example: one hook introduces the recognizable closed product through a hand entering frame and
 setting it beside an everyday task; another uses an unexpected foreground reveal. Tie each opening line to

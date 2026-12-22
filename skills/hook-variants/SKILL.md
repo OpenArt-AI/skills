@@ -34,6 +34,20 @@ approval waiver. These shared rules own the experience flow across every video a
 For presenter-led promotions, also read [opening hooks](references/opening-hooks.md): establish relevance
 in the first 3–5 seconds and show the product from the first image without forcing a spoken brand pitch.
 
+Before the Script Plan fixes any on-screen text or clip count, read section 1 of
+[finishing on this machine](references/finishing-execution.md), which says whether this video uses
+finishing. When it does, read the rest of it, and [finishing craft](references/finishing-craft.md) before
+building the added layer. When finishing needs its one-time setup on this computer, ask for it in the Script
+Plan review and generate once the tools work, as section 2 of that guide describes.
+
+The presenter, and any other person the viewer follows, gets a character sheet: a generated image of them
+from several angles, made before the video and used as a reference in every generation, revision and
+variant, so they stay the same person. Before showing the Script Plan, read
+[characters](references/character-sheet.md). When the user gave no image of them, design the person for this
+product and audience and generate the sheet from text. When they gave photos, build the sheet from the
+photos and use both together. Say it in one sentence in the Script Plan review, generate the sheets after
+the user's go-ahead, and ask the preview or full-quality choice in the reply that shows them.
+
 Read the entrypoint and these shared workflow guides, then follow the relevant references linked below.
 Supporting Markdown is loaded on demand, not automatically in full. Read reference-analysis guides
 for uploaded reference videos, product research for product URLs, direction before authoring, OpenArt
@@ -67,6 +81,11 @@ piece and sound, including product recognition, evidence and payoff. Use
 Use [creative direction](references/creative-direction.md) to connect attention to one main communication goal.
 Choose action, demonstration, situation, comparison, humor, sensory detail or graphics according to the task.
 Use [sequence and prompts](references/sequence-and-prompts.md) to assign a role to each shot, word and sound.
+When the request names or describes a recognizable feed format for the base ad (a creator explainer with the
+result on screen, proof before the how-to, quick steps filmed off a screen, a short brand explainer), or
+leaves the structure open on a brief that plainly suits one, read [ad formats](references/ad-formats.md) and
+build the base ad from that format's script strategy, picture and texture; its openings table is a source
+for the replacement hooks. What the user set stays as set, and this skill's sound plan holds.
 Read [music and sound](references/music-and-sound.md). Explicitly plan no BGM in the complete base prompt,
 every replacement-hook prompt and final assembly. Keep voice and useful natural sounds coherent.
 
@@ -85,10 +104,17 @@ does not add audio jobs or relax the no-BGM policy; generate only the approved n
 
 Generate and accept the complete base ad first. Generate only the additional approved openings next;
 reuse the accepted base body as actual media in every variant. Local assembly is part of this skill:
-follow [assembly and seam review](references/assembly-and-seams.md). Use OpenArt MCP when it supports the
-required operation; otherwise choose an available editor such as FFmpeg. No composition engine or fixed
-executable command is bundled. Do not regenerate the whole ad
+follow [assembly and seam review](references/assembly-and-seams.md). Do not regenerate the whole ad
 for each hook or substitute prompt similarity for real body reuse.
+
+Where finishing is on, the base and every opening are generated as clean pictures. Finishing trims each
+opening, joins it to the same accepted body and lays the words over the result, exactly as written: the
+hook line, captions, the offer and the CTA. The body's captions and on-screen words are built once and
+reused unchanged in every version; each opening carries its own. Show previews assembled, with their
+words in place. A version that changes only added words is a new render and needs no new generation.
+
+Where finishing is off, the generation makes the planned on-screen words, and assembly uses OpenArt MCP
+when it supports the required operation, otherwise an available editor such as FFmpeg.
 
 Use [review and delivery](references/review-and-delivery.md) for product/message clarity, actual text and sound,
 creative intent and variant integrity. Deliver selected videos with prompts, task/settings/reference records

@@ -11,11 +11,14 @@ Use the selected account/workspace and existing authorization. A missing connect
 failed job or inconvenient limit is not evidence that OpenArt lacks the capability: report the specific
 issue and resolve it without silently switching providers. Do not invent endpoint names or supported modes.
 
-Choose supplementary tools only for operations OpenArt MCP does not provide, such as local assembly,
-caption alignment or composition when those operations are absent from its live capabilities. Do not
-replace supported OpenArt operations with another provider or a direct model API. This skill supplies
-no fixed supplementary editor, transcription tool, command recipe, installation flow, project format
-or bundled runtime. Start with the keep/change map and
+Local assembly, caption alignment and composition are done outside OpenArt MCP when they are absent from
+its live capabilities. Where finishing is on, they are done there, as
+[finishing on this machine](../../references/finishing-execution.md) describes: trimming and joining
+ranges, a supporting picture over continuing speech, a closer framing, caption timing from the accepted
+speech, added words and graphics, a music track and clip levels, and the render. Where finishing is off,
+choose supplementary tools only for those operations. Either way, do not replace supported OpenArt
+operations with another provider or a direct model API.
+Start with the keep/change map and
 determine which operations are needed: inspect media, transcribe/align accepted speech, generate changed
 material, edit source ranges, place text, compose graphics, mix sound, render and review.
 
