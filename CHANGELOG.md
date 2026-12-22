@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/OpenArt-AI/skills/compare/v0.5.0...v0.6.0) (2026-12-22)
+
+
+### Features
+
+* add character sheets, video finishing and ad formats to the video skills ([#19](https://github.com/OpenArt-AI/skills/issues/19)) ([9e3b9b5](https://github.com/OpenArt-AI/skills/commit/9e3b9b5fd7976351c6cfd233a17c67870870cd34))
+
 ## [0.5.0](https://github.com/OpenArt-AI/skills/compare/v0.4.0...v0.5.0) (2026-12-03)
 
 
