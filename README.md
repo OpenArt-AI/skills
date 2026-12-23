@@ -109,6 +109,7 @@ OpenArt signs in through my browser with OAuth, so skip API keys. When you finis
 
 | Skill | Use for |
 | --- | --- |
+| `get-started-with-openart` | Where to start: ideas for what to make, by the kind of work you do, and a first image or video your credits cover |
 | `ugc` | Phone-native creator ads: peer recommendations, first looks, everyday product use |
 | `pgc` | Professionally staged presenter footage: reviews, explainers, spokesperson takes |
 | `talking-head` | One person speaking to camera, casual or polished |
@@ -122,7 +123,7 @@ OpenArt signs in through my browser with OAuth, so skip API keys. When you finis
 | `video-resize` | An existing video in another aspect ratio, such as 9:16 for TikTok or 16:9 for YouTube, using the same workflow as `shot-plan` |
 | `character-sheet` | One image of a person or character from several angles, used to keep them the same across videos, using the same workflow as `shot-plan` |
 
-Each skill plans the script and shots with you, quotes the credits, and generates with Seedance
+The other skills plan the script and shots with you, quote the credits, and generate with Seedance
 through OpenArt after you approve. Plain image and video requests need no skill.
 
 ## Usage example

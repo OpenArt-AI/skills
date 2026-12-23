@@ -1,9 +1,10 @@
 {
-  "commit": "c0323eaddaf901484dcc425441e3d08a610bb02a",
+  "commit": "dc13995747d7687c9f20aca8bea2deebf18527ac",
   "skills": {
     "ad-remake": "skills/ad-remake/ad-remake-v1-mcp-claude",
     "ad-variation": "skills/ad-variation/ad-variation-v1-mcp-claude",
     "character-sheet": "skills/character-sheet/character-sheet-v1-mcp-claude",
+    "get-started-with-openart": "skills/get-started-with-openart/get-started-with-openart-v1-mcp-claude",
     "hook-variants": "skills/hook-variants/hook-variants-v1-mcp-claude",
     "performance-ads": "skills/performance-ads/performance-ads-v1-mcp-claude",
     "pgc": "skills/pgc/pgc-v1-mcp-claude",
@@ -57,6 +58,7 @@
     "skills/ad-variation/references/product-understanding.md": "395d579373cfeb1ccaa45d3fbd88a965eac775472f2ddb191f435aecb27238d1",
     "skills/ad-variation/references/video-experience.md": "39179dbab0370db42bf71493ca776ccaffeb061c569964fe09c173fe95b2ec12",
     "skills/character-sheet/SKILL.md": "5ac8341973bd45285479e65e7917a70d48f9857905918a52c70522b3e9324797",
+    "skills/get-started-with-openart/SKILL.md": "e30aaf6f95aeabb75afe6a88dfc8ef46f527e79a5dce61a43fc10608b79d4347",
     "skills/hook-variants/README.md": "a644791aee5de42f3a1a4f6498808643185dda7c1c8373b29e541ffd7699ffaa",
     "skills/hook-variants/SKILL.md": "c1a525466059f155e89844c9c39b5b163ad657611d34b2d7a3bf3aeaaafa30e0",
     "skills/hook-variants/references/ad-formats.md": "026e9761cd7a72037a36eabcfe69a92f619ca1cf218c4d9f5489c0935b9393a9",
