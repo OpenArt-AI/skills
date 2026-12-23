@@ -1,7 +1,7 @@
 {
   "name": "openart",
   "displayName": "OpenArt",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Generate AI images and videos with OpenArt.",
   "author": {
     "name": "OpenArt Inc"
