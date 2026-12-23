@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/OpenArt-AI/skills/compare/v0.6.0...v0.7.0) (2026-12-23)
+
+
+### Features
+
+* add the get-started-with-openart onboarding skill ([#21](https://github.com/OpenArt-AI/skills/issues/21)) ([ef27375](https://github.com/OpenArt-AI/skills/commit/ef273750fa3f3a1bca3490d7bbd36f0dc6bb833a))
+
 ## [0.6.0](https://github.com/OpenArt-AI/skills/compare/v0.5.0...v0.6.0) (2026-12-22)
 
 
